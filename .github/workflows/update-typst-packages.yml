@@ -1,0 +1,203 @@
+name: Update Typst Packages
+
+on:
+  schedule:
+    # 00:00 UTC mỗi Chủ nhật
+    - cron: "0 0 * * 0"
+
+  # Cho phép chạy thủ công
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-typst-packages
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch and parse Typst packages
+        run: |
+          python <<'PY'
+          import concurrent.futures
+          import json
+          import posixpath
+          import time
+          import tomllib
+          import urllib.error
+          import urllib.parse
+          import urllib.request
+          from pathlib import Path
+
+          REPO = "typst/packages"
+          BRANCH = "main"
+
+          API_URL = (
+              f"https://api.github.com/repos/{REPO}"
+              f"/git/trees/{BRANCH}?recursive=1"
+          )
+
+          RAW_BASE = f"https://raw.githubusercontent.com/{REPO}/{BRANCH}"
+
+          def fetch(url, retries=5):
+              request = urllib.request.Request(
+                  url,
+                  headers={"User-Agent": "typst-package-indexer"}
+              )
+
+              for attempt in range(retries):
+                  try:
+                      with urllib.request.urlopen(
+                          request, timeout=30
+                      ) as response:
+                          return response.read()
+
+                  except urllib.error.HTTPError as error:
+                      if error.code == 404:
+                          raise
+
+                      if error.code not in (403, 429, 500, 502, 503, 504):
+                          raise
+
+                      if attempt == retries - 1:
+                          raise
+
+                  except (urllib.error.URLError, TimeoutError):
+                      if attempt == retries - 1:
+                          raise
+
+                  time.sleep(2 ** attempt)
+
+          print("Fetching repository tree...")
+
+          tree_data = json.loads(fetch(API_URL))
+
+          if tree_data.get("truncated"):
+              raise RuntimeError(
+                  "GitHub returned a truncated tree. "
+                  "Cannot guarantee a complete package index."
+              )
+
+          manifests = [
+              item["path"]
+              for item in tree_data["tree"]
+              if item["type"] == "blob"
+              and item["path"].startswith("packages/preview/")
+              and item["path"].endswith("/typst.toml")
+          ]
+
+          print(f"Found {len(manifests)} package manifests.")
+
+          def parse_manifest(path):
+              encoded_path = urllib.parse.quote(path, safe="/@:+-._~")
+              url = f"{RAW_BASE}/{encoded_path}"
+
+              data = tomllib.loads(fetch(url).decode("utf-8"))
+
+              package = data.get("package")
+              if not isinstance(package, dict):
+                  raise ValueError(f"Missing [package] in {path}")
+
+              fields = (
+                  "name",
+                  "version",
+                  "authors",
+                  "license",
+                  "description",
+                  "homepage",
+                  "repository",
+                  "keywords",
+                  "categories",
+                  "disciplines",
+              )
+
+              result = {
+                  key: package.get(key)
+                  for key in fields
+              }
+
+              # Thumbnail nằm trong [template], đường dẫn tương đối
+              # với thư mục chứa typst.toml.
+              thumbnail = data.get("template", {}).get("thumbnail")
+
+              if thumbnail:
+                  package_dir = posixpath.dirname(path)
+                  thumbnail_path = posixpath.normpath(
+                      posixpath.join(package_dir, thumbnail)
+                  )
+
+                  if (
+                      thumbnail_path.startswith("../")
+                      or thumbnail_path.startswith("/")
+                  ):
+                      raise ValueError(
+                          f"Invalid thumbnail path in {path}"
+                      )
+
+                  encoded_thumbnail = urllib.parse.quote(
+                      thumbnail_path, safe="/@:+-._~"
+                  )
+
+                  result["thumbnail"] = (
+                      f"{RAW_BASE}/{encoded_thumbnail}"
+                  )
+              else:
+                  result["thumbnail"] = None
+
+              return result
+
+          print("Parsing manifests...")
+
+          with concurrent.futures.ThreadPoolExecutor(
+              max_workers=12
+          ) as executor:
+              packages = list(executor.map(parse_manifest, manifests))
+
+          packages.sort(
+              key=lambda item: (
+                  item.get("name") or "",
+                  item.get("version") or ""
+              )
+          )
+
+          output = Path("typst-packages.json")
+          output.write_text(
+              json.dumps(
+                  packages,
+                  ensure_ascii=False,
+                  indent=2
+              ) + "\n",
+              encoding="utf-8"
+          )
+
+          print(f"Successfully indexed {len(packages)} packages.")
+          print(f"Output: {output}")
+          PY
+
+      - name: Commit updated package index
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add typst-packages.json
+
+          if git diff --cached --quiet; then
+            echo "No changes detected."
+            exit 0
+          fi
+
+          git commit -m "chore: update Typst package index"
+          git push
