@@ -5,7 +5,6 @@ on:
     # 00:00 UTC mỗi Chủ nhật
     - cron: "0 0 * * 0"
 
-  # Cho phép chạy thủ công
   workflow_dispatch:
 
 permissions:
@@ -29,142 +28,133 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Fetch and parse Typst packages
+      - name: Sparse clone Typst packages
+        run: |
+          REPO_DIR="$RUNNER_TEMP/typst-packages"
+
+          echo "Cloning Typst packages repository..."
+
+          git clone \
+            --depth 1 \
+            --filter=blob:none \
+            --single-branch \
+            --branch main \
+            --no-checkout \
+            https://github.com/typst/packages.git \
+            "$REPO_DIR"
+
+          echo "Configuring sparse checkout..."
+
+          git -C "$REPO_DIR" sparse-checkout init --no-cone
+
+          git -C "$REPO_DIR" sparse-checkout set \
+            --no-cone \
+            'packages/preview/*/*/typst.toml'
+
+          echo "Checking out manifests..."
+
+          git -C "$REPO_DIR" checkout main
+
+          echo "Sparse checkout completed."
+
+      - name: Parse package manifests
+        env:
+          REPO_DIR: ${{ runner.temp }}/typst-packages
         run: |
           python <<'PY'
-          import concurrent.futures
           import json
           import posixpath
-          import time
           import tomllib
-          import urllib.error
-          import urllib.parse
-          import urllib.request
           from pathlib import Path
+          from urllib.parse import quote
 
           REPO = "typst/packages"
           BRANCH = "main"
 
-          API_URL = (
-              f"https://api.github.com/repos/{REPO}"
-              f"/git/trees/{BRANCH}?recursive=1"
+          ROOT = Path(__import__("os").environ["REPO_DIR"])
+
+          RAW_BASE = (
+              f"https://raw.githubusercontent.com/"
+              f"{REPO}/{BRANCH}"
           )
 
-          RAW_BASE = f"https://raw.githubusercontent.com/{REPO}/{BRANCH}"
+          manifests = sorted(
+              ROOT.glob("packages/preview/*/*/typst.toml")
+          )
 
-          def fetch(url, retries=5):
-              request = urllib.request.Request(
-                  url,
-                  headers={"User-Agent": "typst-package-indexer"}
-              )
+          print(f"Found {len(manifests)} manifests.")
 
-              for attempt in range(retries):
-                  try:
-                      with urllib.request.urlopen(
-                          request, timeout=30
-                      ) as response:
-                          return response.read()
-
-                  except urllib.error.HTTPError as error:
-                      if error.code == 404:
-                          raise
-
-                      if error.code not in (403, 429, 500, 502, 503, 504):
-                          raise
-
-                      if attempt == retries - 1:
-                          raise
-
-                  except (urllib.error.URLError, TimeoutError):
-                      if attempt == retries - 1:
-                          raise
-
-                  time.sleep(2 ** attempt)
-
-          print("Fetching repository tree...")
-
-          tree_data = json.loads(fetch(API_URL))
-
-          if tree_data.get("truncated"):
+          if not manifests:
               raise RuntimeError(
-                  "GitHub returned a truncated tree. "
-                  "Cannot guarantee a complete package index."
+                  "No package manifests found. "
+                  "Check sparse checkout patterns."
               )
 
-          manifests = [
-              item["path"]
-              for item in tree_data["tree"]
-              if item["type"] == "blob"
-              and item["path"].startswith("packages/preview/")
-              and item["path"].endswith("/typst.toml")
-          ]
+          packages = []
 
-          print(f"Found {len(manifests)} package manifests.")
+          fields = (
+              "name",
+              "version",
+              "authors",
+              "license",
+              "description",
+              "homepage",
+              "repository",
+              "keywords",
+              "categories",
+              "disciplines",
+          )
 
-          def parse_manifest(path):
-              encoded_path = urllib.parse.quote(path, safe="/@:+-._~")
-              url = f"{RAW_BASE}/{encoded_path}"
+          for manifest_path in manifests:
+              relative_path = manifest_path.relative_to(ROOT).as_posix()
 
-              data = tomllib.loads(fetch(url).decode("utf-8"))
+              with manifest_path.open("rb") as file:
+                  data = tomllib.load(file)
 
               package = data.get("package")
-              if not isinstance(package, dict):
-                  raise ValueError(f"Missing [package] in {path}")
 
-              fields = (
-                  "name",
-                  "version",
-                  "authors",
-                  "license",
-                  "description",
-                  "homepage",
-                  "repository",
-                  "keywords",
-                  "categories",
-                  "disciplines",
-              )
+              if not isinstance(package, dict):
+                  raise ValueError(
+                      f"Missing [package] in {relative_path}"
+                  )
 
               result = {
-                  key: package.get(key)
-                  for key in fields
+                  field: package.get(field)
+                  for field in fields
               }
 
-              # Thumbnail nằm trong [template], đường dẫn tương đối
-              # với thư mục chứa typst.toml.
+              # Lấy thumbnail từ [template].
               thumbnail = data.get("template", {}).get("thumbnail")
 
               if thumbnail:
-                  package_dir = posixpath.dirname(path)
+                  package_dir = posixpath.dirname(relative_path)
+
                   thumbnail_path = posixpath.normpath(
                       posixpath.join(package_dir, thumbnail)
                   )
 
                   if (
-                      thumbnail_path.startswith("../")
-                      or thumbnail_path.startswith("/")
+                      thumbnail_path.startswith("/")
+                      or thumbnail_path == ".."
+                      or thumbnail_path.startswith("../")
+                      or not thumbnail_path.startswith(package_dir + "/")
                   ):
                       raise ValueError(
-                          f"Invalid thumbnail path in {path}"
+                          f"Invalid thumbnail path in {relative_path}"
                       )
 
-                  encoded_thumbnail = urllib.parse.quote(
-                      thumbnail_path, safe="/@:+-._~"
+                  thumbnail_path = quote(
+                      thumbnail_path,
+                      safe="/@:+-._~"
                   )
 
                   result["thumbnail"] = (
-                      f"{RAW_BASE}/{encoded_thumbnail}"
+                      f"{RAW_BASE}/{thumbnail_path}"
                   )
               else:
                   result["thumbnail"] = None
 
-              return result
-
-          print("Parsing manifests...")
-
-          with concurrent.futures.ThreadPoolExecutor(
-              max_workers=12
-          ) as executor:
-              packages = list(executor.map(parse_manifest, manifests))
+              packages.append(result)
 
           packages.sort(
               key=lambda item: (
@@ -174,6 +164,7 @@ jobs:
           )
 
           output = Path("typst-packages.json")
+
           output.write_text(
               json.dumps(
                   packages,
@@ -183,14 +174,15 @@ jobs:
               encoding="utf-8"
           )
 
-          print(f"Successfully indexed {len(packages)} packages.")
+          print(f"Indexed {len(packages)} packages.")
           print(f"Output: {output}")
           PY
 
       - name: Commit updated package index
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.email \
+            "41898282+github-actions[bot]@users.noreply.github.com"
 
           git add typst-packages.json
 
