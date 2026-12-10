@@ -1,0 +1,2 @@
+# TypstPackageIndex
+Typst package index
