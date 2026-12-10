@@ -214,6 +214,19 @@ jobs:
                   for field in fields
               }
 
+              # Preserve template metadata as a nested JSON field.
+              # Non-template packages receive template: null.
+              template = data.get("template")
+
+              if isinstance(template, dict):
+                  result["template"] = {
+                      key: template[key]
+                      for key in ("path", "entrypoint")
+                      if key in template
+                  }
+              else:
+                  result["template"] = None
+
               name = package.get("name")
               version = package.get("version")
 
