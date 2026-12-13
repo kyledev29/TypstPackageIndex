@@ -847,6 +847,36 @@
     "thumbnail": null
   },
   {
+    "name": "abntyp",
+    "version": "0.8.0",
+    "authors": [
+      "Esdras"
+    ],
+    "license": "MIT",
+    "description": "Format academic documents following Brazilian ABNT standards.",
+    "homepage": null,
+    "repository": "https://github.com/3sdras/abntyp",
+    "keywords": [
+      "abnt",
+      "tcc",
+      "tese",
+      "thesis",
+      "artigo",
+      "paper",
+      "acadêmico",
+      "brasileiro"
+    ],
+    "categories": [
+      "paper",
+      "thesis",
+      "report"
+    ],
+    "disciplines": null,
+    "template": null,
+    "last_updated": "2026-12-11T09:12:55Z",
+    "thumbnail": null
+  },
+  {
     "name": "abyss-book",
     "version": "0.2.9",
     "authors": [
@@ -17353,6 +17383,30 @@
     "disciplines": null,
     "template": null,
     "last_updated": "2026-09-25T07:40:53Z",
+    "thumbnail": null
+  },
+  {
+    "name": "checkmate-me",
+    "version": "0.1.0",
+    "authors": [
+      "xiangfengyepan"
+    ],
+    "license": "GPL-3.0-or-later",
+    "description": "Play chess against Stockfish inside your document.",
+    "homepage": null,
+    "repository": "https://github.com/xiangfengyepan/typst-chess",
+    "keywords": [
+      "chess",
+      "stockfish",
+      "game",
+      "board"
+    ],
+    "categories": [
+      "fun"
+    ],
+    "disciplines": null,
+    "template": null,
+    "last_updated": "2026-12-11T11:01:34Z",
     "thumbnail": null
   },
   {
@@ -37894,6 +37948,37 @@
     ],
     "template": null,
     "last_updated": "2026-12-01T09:46:22Z",
+    "thumbnail": null
+  },
+  {
+    "name": "exercise-bank",
+    "version": "0.9.0",
+    "authors": [
+      "Nathan Scheinmann"
+    ],
+    "license": "MIT",
+    "description": "Exercise management with solutions, metadata, filtering, and exercise banks for educational documents",
+    "homepage": null,
+    "repository": "https://github.com/nathan-ed/typst-package-exercise-bank",
+    "keywords": [
+      "exercises",
+      "solutions",
+      "education",
+      "bank",
+      "teaching",
+      "mathematics",
+      "filtering"
+    ],
+    "categories": [
+      "components",
+      "utility"
+    ],
+    "disciplines": [
+      "mathematics",
+      "education"
+    ],
+    "template": null,
+    "last_updated": "2026-12-11T10:46:14Z",
     "thumbnail": null
   },
   {
@@ -60790,6 +60875,34 @@
     "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/js/0.1.4/thumbnail.png"
   },
   {
+    "name": "jsdraw",
+    "version": "0.3.0",
+    "authors": [
+      "Marco Vicari <@caccapuzz-klipper>"
+    ],
+    "license": "MIT",
+    "description": "Draw figures in JavaScript, rendered with CeTZ or SVG",
+    "homepage": null,
+    "repository": "https://github.com/caccapuzz-klipper/Jsdraw_typst",
+    "keywords": [
+      "javascript",
+      "quickjs",
+      "drawing",
+      "cetz",
+      "svg",
+      "figures",
+      "plot",
+      "diagram"
+    ],
+    "categories": [
+      "visualization"
+    ],
+    "disciplines": null,
+    "template": null,
+    "last_updated": "2026-12-11T09:09:28Z",
+    "thumbnail": null
+  },
+  {
     "name": "jsonpath",
     "version": "0.1.0",
     "authors": [
@@ -62088,6 +62201,31 @@
     "disciplines": null,
     "template": null,
     "last_updated": "2026-10-30T08:28:49Z",
+    "thumbnail": null
+  },
+  {
+    "name": "keisen",
+    "version": "0.3.0",
+    "authors": [
+      "Mickaël Canouil <https://mickael.canouil.fr>"
+    ],
+    "license": "MIT",
+    "description": "Create elegant display tables from tabular data.",
+    "homepage": "https://m.canouil.dev/keisen",
+    "repository": "https://github.com/mcanouil/keisen",
+    "keywords": [
+      "table",
+      "display-table",
+      "formatting",
+      "reporting"
+    ],
+    "categories": [
+      "visualization",
+      "components"
+    ],
+    "disciplines": null,
+    "template": null,
+    "last_updated": "2026-12-11T07:46:01Z",
     "thumbnail": null
   },
   {
@@ -66212,6 +66350,36 @@
     },
     "last_updated": "2026-01-08T09:53:06Z",
     "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/lion-ecl/0.1.0/thumbnail.png"
+  },
+  {
+    "name": "liquilens",
+    "version": "0.1.0",
+    "authors": [
+      "KaranocaVe <@KaranocaVe>"
+    ],
+    "license": "MIT",
+    "description": "Render refractive Liquid Glass optics and morphing lenses.",
+    "homepage": null,
+    "repository": "https://github.com/KaranocaVe/liquid-glass-typst",
+    "keywords": [
+      "liquilens",
+      "liquidglass",
+      "liquid-glass",
+      "glassmorphism",
+      "refraction",
+      "shader",
+      "ui",
+      "slides"
+    ],
+    "categories": [
+      "visualization",
+      "components",
+      "presentation"
+    ],
+    "disciplines": null,
+    "template": null,
+    "last_updated": "2026-12-11T08:02:05Z",
+    "thumbnail": null
   },
   {
     "name": "litfass",
@@ -93034,6 +93202,31 @@
     "thumbnail": null
   },
   {
+    "name": "pillole",
+    "version": "0.2.1",
+    "authors": [
+      "Adriano Fantini <@adrfantini>"
+    ],
+    "license": "MIT",
+    "description": "Multi-line bi-colored GitLab-style scoped labels (pills).",
+    "homepage": null,
+    "repository": "https://github.com/adrfantini/typst-scoped-pills",
+    "keywords": [
+      "label",
+      "badge",
+      "pill",
+      "gitlab",
+      "scoped-label"
+    ],
+    "categories": [
+      "components"
+    ],
+    "disciplines": null,
+    "template": null,
+    "last_updated": "2026-12-11T09:11:51Z",
+    "thumbnail": null
+  },
+  {
     "name": "pinit",
     "version": "0.1.0",
     "authors": [
@@ -96775,6 +96968,29 @@
     "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/punipo-text-lab/0.1.0/thumbnail.png"
   },
   {
+    "name": "pure-slides",
+    "version": "0.1.0",
+    "authors": [
+      "Martin Rouxel <@happizy>"
+    ],
+    "license": "MIT-0",
+    "description": "Create slides with speaker notes and dark mode.",
+    "homepage": null,
+    "repository": null,
+    "keywords": [
+      "slides",
+      "speaker notes",
+      "solarized"
+    ],
+    "categories": [
+      "presentation"
+    ],
+    "disciplines": null,
+    "template": null,
+    "last_updated": "2026-12-11T10:42:52Z",
+    "thumbnail": null
+  },
+  {
     "name": "put-thesis",
     "version": "0.1.0",
     "authors": [
@@ -97000,6 +97216,33 @@
     },
     "last_updated": "2026-12-07T13:27:11Z",
     "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/pzai-expose-unofficial/0.1.1/thumbnail.png"
+  },
+  {
+    "name": "pzai-thesis-unofficial",
+    "version": "0.1.0",
+    "authors": [
+      "Simon Mederer <https://github.com/MedSim9906>"
+    ],
+    "license": "MIT",
+    "description": "Unofficial template for PHD thesis for the Promotionszentrum Angewandte Informatik.",
+    "homepage": null,
+    "repository": "https://github.com/MedSim9906/pzai-thesis-typst",
+    "keywords": [
+      "phd",
+      "thesis",
+      "computer science",
+      "outline"
+    ],
+    "categories": [
+      "thesis"
+    ],
+    "disciplines": null,
+    "template": {
+      "path": "template",
+      "entrypoint": "thesis.typ"
+    },
+    "last_updated": "2026-12-11T14:56:40Z",
+    "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/pzai-thesis-unofficial/0.1.0/thumbnail.png"
   },
   {
     "name": "qcm",
@@ -100178,6 +100421,36 @@
     "thumbnail": null
   },
   {
+    "name": "reshikist",
+    "version": "0.6.0",
+    "authors": [
+      "Abraham Mendoza"
+    ],
+    "license": "MIT OR Apache-2.0",
+    "description": "Plugin for rendering chemical structure drawings from RSK, SMILES, MOL, CDXML, and more",
+    "homepage": null,
+    "repository": "https://github.com/amlab-icmol/reshikist",
+    "keywords": [
+      "reshiki",
+      "chemistry",
+      "molecule",
+      "svg",
+      "wasm",
+      "smiles",
+      "cdxml",
+      "mol"
+    ],
+    "categories": [
+      "visualization"
+    ],
+    "disciplines": [
+      "chemistry"
+    ],
+    "template": null,
+    "last_updated": "2026-12-10T15:43:32Z",
+    "thumbnail": null
+  },
+  {
     "name": "resumania",
     "version": "1.0.0",
     "authors": [
@@ -102835,6 +103108,26 @@
     "disciplines": null,
     "template": null,
     "last_updated": "2026-09-28T07:53:39Z",
+    "thumbnail": null
+  },
+  {
+    "name": "sanor",
+    "version": "0.3.1",
+    "authors": [
+      "pacaunt <@pacaunt>"
+    ],
+    "license": "MIT",
+    "description": "Precise animated presentation utility",
+    "homepage": null,
+    "repository": "https://github.com/pacaunt/sanor",
+    "keywords": null,
+    "categories": [
+      "utility",
+      "presentation"
+    ],
+    "disciplines": null,
+    "template": null,
+    "last_updated": "2026-12-11T10:45:35Z",
     "thumbnail": null
   },
   {
@@ -112183,6 +112476,40 @@
     ],
     "template": null,
     "last_updated": "2026-12-09T14:05:20Z",
+    "thumbnail": null
+  },
+  {
+    "name": "solveng",
+    "version": "3.2.0",
+    "authors": [
+      "David Bieregger <@BierDav>"
+    ],
+    "license": "MIT",
+    "description": "Calculate the math you write, with units and every step shown.",
+    "homepage": null,
+    "repository": "https://github.com/BierDav/solveng",
+    "keywords": [
+      "units",
+      "solver",
+      "equations",
+      "engineering",
+      "physics",
+      "calculation",
+      "quantities",
+      "SI"
+    ],
+    "categories": [
+      "scripting",
+      "visualization",
+      "utility"
+    ],
+    "disciplines": [
+      "engineering",
+      "physics",
+      "education"
+    ],
+    "template": null,
+    "last_updated": "2026-12-11T11:13:05Z",
     "thumbnail": null
   },
   {
@@ -130776,6 +131103,27 @@
     "thumbnail": null
   },
   {
+    "name": "tylog",
+    "version": "0.3.0",
+    "authors": [
+      "BerlogaBob <@berlogabob>"
+    ],
+    "license": "MIT",
+    "description": "Semantic note, link, tag, attachment, and task metadata for TyLog vaults.",
+    "homepage": null,
+    "repository": "https://github.com/berlogabob/TypstSeq",
+    "keywords": null,
+    "categories": [
+      "utility"
+    ],
+    "disciplines": [
+      "computer-science"
+    ],
+    "template": null,
+    "last_updated": "2026-12-11T10:15:19Z",
+    "thumbnail": null
+  },
+  {
     "name": "tyniverse",
     "version": "0.2.3",
     "authors": [
@@ -137577,6 +137925,43 @@
     },
     "last_updated": "2026-11-03T14:14:51Z",
     "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/unofficial-oe-nik-thesis/0.1.1/thumbnail.png"
+  },
+  {
+    "name": "unofficial-oe-nik-thesis",
+    "version": "0.2.0",
+    "authors": [
+      "Gergő István Gutyina <https://github.com/gepbird>"
+    ],
+    "license": "MIT-0",
+    "description": "Thesis at Óbuda University's Faculty of Informatics (NIK).",
+    "homepage": null,
+    "repository": "https://github.com/gepbird/unofficial-oe-nik-thesis",
+    "keywords": [
+      "ÓE",
+      "OE",
+      "Óbudai Egyetem",
+      "Óbuda University",
+      "Obuda University",
+      "NIK",
+      "Neumann János Informatikai Kar",
+      "John von Neumann Faculty of Informatics",
+      "szakdolgozat",
+      "diplomamunka",
+      "thesis"
+    ],
+    "categories": [
+      "thesis"
+    ],
+    "disciplines": [
+      "computer-science",
+      "engineering"
+    ],
+    "template": {
+      "path": "template",
+      "entrypoint": "main.typ"
+    },
+    "last_updated": "2026-12-11T14:54:59Z",
+    "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/unofficial-oe-nik-thesis/0.2.0/thumbnail.png"
   },
   {
     "name": "unofficial-ouc-bachelor-thesis",
