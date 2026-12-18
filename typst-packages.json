@@ -5193,6 +5193,33 @@
     "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/appreciated-letter/0.1.0/thumbnail.png"
   },
   {
+    "name": "appreciated-letter",
+    "version": "0.2.0",
+    "authors": [
+      "Typst GmbH <https://typst.app>"
+    ],
+    "license": "MIT-0",
+    "description": "Correspond with business associates and your friends via mail",
+    "homepage": null,
+    "repository": "https://github.com/typst/templates",
+    "keywords": [
+      "correspondence",
+      "mail",
+      "letter",
+      "DIN 5008"
+    ],
+    "categories": [
+      "office"
+    ],
+    "disciplines": null,
+    "template": {
+      "path": "template",
+      "entrypoint": "main.typ"
+    },
+    "last_updated": "2026-12-17T21:41:26Z",
+    "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/appreciated-letter/0.2.0/thumbnail.png"
+  },
+  {
     "name": "approximate-acmsmall",
     "version": "0.1.0",
     "authors": [
@@ -7359,6 +7386,32 @@
     "thumbnail": null
   },
   {
+    "name": "bamboo",
+    "version": "0.2.0",
+    "authors": [
+      "Alex Anderson"
+    ],
+    "license": "MIT",
+    "description": "Load, transform and summarise tabular data.",
+    "homepage": null,
+    "repository": "https://github.com/Alpha9463/bamboo",
+    "keywords": [
+      "dataframe",
+      "data",
+      "csv",
+      "statistics",
+      "table"
+    ],
+    "categories": [
+      "scripting",
+      "integration"
+    ],
+    "disciplines": null,
+    "template": null,
+    "last_updated": "2026-12-17T21:40:10Z",
+    "thumbnail": null
+  },
+  {
     "name": "bamdone-aiaa",
     "version": "0.1.0",
     "authors": [
@@ -7860,6 +7913,32 @@
     "disciplines": [],
     "template": null,
     "last_updated": "2026-07-21T12:18:09Z",
+    "thumbnail": null
+  },
+  {
+    "name": "bar-point",
+    "version": "0.2.0",
+    "authors": [
+      "H Mort <@mismatchtea>"
+    ],
+    "license": "MIT",
+    "description": "create backgammon diagrams and show checker movement from XGID, OGID, or GNUID strings",
+    "homepage": null,
+    "repository": "https://github.com/mismatchtea/bar-point/",
+    "keywords": [
+      "game",
+      "backgammon",
+      "checkers",
+      "board",
+      "xgid"
+    ],
+    "categories": [
+      "fun",
+      "visualization"
+    ],
+    "disciplines": [],
+    "template": null,
+    "last_updated": "2026-12-17T09:18:26Z",
     "thumbnail": null
   },
   {
@@ -9859,6 +9938,40 @@
     ],
     "template": null,
     "last_updated": "2026-12-09T14:03:55Z",
+    "thumbnail": null
+  },
+  {
+    "name": "beautitled",
+    "version": "0.5.1",
+    "authors": [
+      "Nathan Scheinmann"
+    ],
+    "license": "MIT",
+    "description": "Sleek print-friendly heading styles for chapters, sections, parts, and tables of contents",
+    "homepage": null,
+    "repository": "https://github.com/nathan-ed/typst-package-beautitled",
+    "keywords": [
+      "headings",
+      "titles",
+      "chapters",
+      "sections",
+      "styling",
+      "themes",
+      "toc",
+      "outline",
+      "education",
+      "textbook"
+    ],
+    "categories": [
+      "components",
+      "layout"
+    ],
+    "disciplines": [
+      "mathematics",
+      "education"
+    ],
+    "template": null,
+    "last_updated": "2026-12-14T15:52:36Z",
     "thumbnail": null
   },
   {
@@ -12669,6 +12782,29 @@
     "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/bookly/5.3.1/thumbnails/main.png"
   },
   {
+    "name": "bookly",
+    "version": "5.3.2",
+    "authors": [
+      "Mathieu Aucejo and contributors"
+    ],
+    "license": "MIT",
+    "description": "A clean, customizable template for writing and publishing structured books with front matter, chapters, and consistent styling.",
+    "homepage": null,
+    "repository": "https://github.com/maucejo/bookly",
+    "keywords": null,
+    "categories": [
+      "book",
+      "model"
+    ],
+    "disciplines": null,
+    "template": {
+      "path": "template",
+      "entrypoint": "main.typ"
+    },
+    "last_updated": "2026-12-17T08:51:58Z",
+    "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/bookly/5.3.2/thumbnails/main.png"
+  },
+  {
     "name": "booktabs",
     "version": "0.0.1",
     "authors": [
@@ -15180,6 +15316,31 @@
     "disciplines": null,
     "template": null,
     "last_updated": "2026-07-06T07:44:35Z",
+    "thumbnail": null
+  },
+  {
+    "name": "callisto",
+    "version": "0.3.1",
+    "authors": [
+      "Jeremie Knuesel <@sijow>"
+    ],
+    "license": "MIT",
+    "description": "Read Jupyter notebooks and execute code blocks",
+    "homepage": null,
+    "repository": "https://github.com/sijow/callisto",
+    "keywords": [
+      "jupyter",
+      "notebook",
+      "import",
+      "execute"
+    ],
+    "categories": [
+      "integration",
+      "utility"
+    ],
+    "disciplines": null,
+    "template": null,
+    "last_updated": "2026-12-16T13:42:28Z",
     "thumbnail": null
   },
   {
@@ -19253,6 +19414,23 @@
     "thumbnail": null
   },
   {
+    "name": "citegeist",
+    "version": "0.4.0",
+    "authors": [
+      "Alexander Koller <akoller@gmail.com>"
+    ],
+    "license": "MIT",
+    "description": "Parse BibTeX bibliographies into dictionaries with structured names and dates.",
+    "homepage": null,
+    "repository": "https://github.com/alexanderkoller/typst-citegeist",
+    "keywords": null,
+    "categories": null,
+    "disciplines": null,
+    "template": null,
+    "last_updated": "2026-12-15T15:54:47Z",
+    "thumbnail": null
+  },
+  {
     "name": "citesugar",
     "version": "0.1.0",
     "authors": [
@@ -20339,6 +20517,37 @@
     },
     "last_updated": "2026-01-09T10:13:04Z",
     "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/classicthesis/0.1.0/thumbnail.png"
+  },
+  {
+    "name": "classmates",
+    "version": "0.1.0",
+    "authors": [
+      "lkoehl <@lkoehl>"
+    ],
+    "license": "MIT",
+    "description": "Draw friendly comic-style portraits of people.",
+    "homepage": null,
+    "repository": "https://github.com/lkoehl/classmates",
+    "keywords": [
+      "people",
+      "portrait",
+      "avatar",
+      "character",
+      "comic",
+      "cetz",
+      "education",
+      "worksheet"
+    ],
+    "categories": [
+      "visualization",
+      "components"
+    ],
+    "disciplines": [
+      "education"
+    ],
+    "template": null,
+    "last_updated": "2026-12-17T21:34:29Z",
+    "thumbnail": null
   },
   {
     "name": "classy-german-invoice",
@@ -22866,6 +23075,37 @@
     },
     "last_updated": "2026-03-02T14:54:09Z",
     "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/clearly-hm/0.1.1/thumbnail.png"
+  },
+  {
+    "name": "clearly-hm",
+    "version": "0.2.0",
+    "authors": [
+      "Tobias Wölfel <@towoe>"
+    ],
+    "license": "MIT",
+    "description": "Unofficial Touying theme for HM Hochschule München University of Applied Sciences.",
+    "homepage": null,
+    "repository": "https://github.com/towoe/clearly-hm",
+    "keywords": [
+      "touying",
+      "theme",
+      "hm",
+      "slides",
+      "presentation",
+      "München",
+      "Munich",
+      "Hochschule"
+    ],
+    "categories": [
+      "presentation"
+    ],
+    "disciplines": null,
+    "template": {
+      "path": "template",
+      "entrypoint": "slides.typ"
+    },
+    "last_updated": "2026-12-14T13:07:58Z",
+    "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/clearly-hm/0.2.0/thumbnail.png"
   },
   {
     "name": "clickworthy-resume",
@@ -26794,6 +27034,71 @@
     "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/crisp-cv/1.0.0/thumbnail.png"
   },
   {
+    "name": "crisp-econ",
+    "version": "0.1.0",
+    "authors": [
+      "Xiyan Zhou <@xiyanzhou>"
+    ],
+    "license": "MIT AND MIT-0",
+    "description": "Clean economics working paper following AEA conventions.",
+    "homepage": null,
+    "repository": "https://github.com/xiyanzhou/crisp-econ",
+    "keywords": [
+      "economics",
+      "working-paper",
+      "academic",
+      "aea",
+      "econometrics",
+      "manuscript"
+    ],
+    "categories": [
+      "paper"
+    ],
+    "disciplines": [
+      "economics",
+      "finance"
+    ],
+    "template": {
+      "path": "template",
+      "entrypoint": "main.typ"
+    },
+    "last_updated": "2026-12-15T15:01:20Z",
+    "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/crisp-econ/0.1.0/thumbnail.png"
+  },
+  {
+    "name": "crisp-econ",
+    "version": "0.2.0",
+    "authors": [
+      "Xiyan Zhou <@xiyanzhou>"
+    ],
+    "license": "MIT AND MIT-0",
+    "description": "Working papers and submissions in economics and business.",
+    "homepage": null,
+    "repository": "https://github.com/xiyanzhou/crisp-econ",
+    "keywords": [
+      "economics",
+      "finance",
+      "management",
+      "working-paper",
+      "econometrics",
+      "manuscript"
+    ],
+    "categories": [
+      "paper"
+    ],
+    "disciplines": [
+      "economics",
+      "finance",
+      "business"
+    ],
+    "template": {
+      "path": "template",
+      "entrypoint": "main.typ"
+    },
+    "last_updated": "2026-12-18T08:19:13Z",
+    "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/crisp-econ/0.2.0/thumbnail.png"
+  },
+  {
     "name": "cross-circle",
     "version": "1.0.0",
     "authors": [
@@ -28766,6 +29071,31 @@
     "disciplines": null,
     "template": null,
     "last_updated": "2026-03-13T09:09:56Z",
+    "thumbnail": null
+  },
+  {
+    "name": "daily-scoop",
+    "version": "0.1.0",
+    "authors": [
+      "BIOMIXA <https://biomixa.com>"
+    ],
+    "license": "MIT",
+    "description": "Draw US-style Supplement Facts panels with calculated percent Daily Values.",
+    "homepage": null,
+    "repository": "https://github.com/biomixa/daily-scoop",
+    "keywords": [
+      "supplement facts",
+      "dietary supplement",
+      "daily value",
+      "nutrition",
+      "label"
+    ],
+    "categories": [
+      "components"
+    ],
+    "disciplines": null,
+    "template": null,
+    "last_updated": "2026-12-17T09:14:44Z",
     "thumbnail": null
   },
   {
@@ -38252,6 +38582,39 @@
     "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/exp-resume/0.3.0/thumbnail.png"
   },
   {
+    "name": "exzellenz-tum-article",
+    "version": "0.1.0",
+    "authors": [
+      "Johann Hagerer <https://github.com/jhagerer>"
+    ],
+    "license": "MIT-0",
+    "description": "Scientific article in the TUM corporate design",
+    "homepage": null,
+    "repository": "https://github.com/jhagerer/tum-article-typst",
+    "keywords": [
+      "TUM",
+      "München",
+      "Munich",
+      "TU München",
+      "TU Munich",
+      "Technische Universität München",
+      "Technical University of Munich",
+      "Article",
+      "Paper",
+      "Two-column"
+    ],
+    "categories": [
+      "paper"
+    ],
+    "disciplines": [],
+    "template": {
+      "path": "template",
+      "entrypoint": "main.typ"
+    },
+    "last_updated": "2026-12-14T13:02:28Z",
+    "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/exzellenz-tum-article/0.1.0/thumbnail.png"
+  },
+  {
     "name": "exzellenz-tum-thesis",
     "version": "0.1.0",
     "authors": [
@@ -42018,6 +42381,34 @@
     "thumbnail": null
   },
   {
+    "name": "fleuron",
+    "version": "0.1.0",
+    "authors": [
+      "Achintya <@Ciatel-Arlanta>"
+    ],
+    "license": "MIT",
+    "description": "Add charts, callouts, cards and stats to your documents.",
+    "homepage": "https://fleuron.achintyakj.tech",
+    "repository": "https://github.com/Ciatel-Arlanta/fleuron",
+    "keywords": [
+      "components",
+      "ui",
+      "callout",
+      "card",
+      "timeline",
+      "dashboard",
+      "design"
+    ],
+    "categories": [
+      "components",
+      "visualization"
+    ],
+    "disciplines": null,
+    "template": null,
+    "last_updated": "2026-12-15T14:48:03Z",
+    "thumbnail": null
+  },
+  {
     "name": "flipside",
     "version": "0.2.1",
     "authors": [
@@ -42293,6 +42684,31 @@
     },
     "last_updated": "2026-03-03T17:49:09Z",
     "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/flow-way/0.2.0/assets/thumbnail.png"
+  },
+  {
+    "name": "flowchastic",
+    "version": "0.1.0",
+    "authors": [
+      "Pyrix25633"
+    ],
+    "license": "GPL-3.0-only",
+    "description": "Create Flowcharts without messing with the grahics.",
+    "homepage": null,
+    "repository": "https://github.com/Pyrix25633/flowchastic",
+    "keywords": [
+      "Flowcharts",
+      "Flowchart",
+      "Code diagram",
+      "Flow diagram"
+    ],
+    "categories": [
+      "visualization",
+      "scripting"
+    ],
+    "disciplines": null,
+    "template": null,
+    "last_updated": "2026-12-15T14:45:23Z",
+    "thumbnail": null
   },
   {
     "name": "flupke-headstamp",
@@ -43845,6 +44261,31 @@
     "disciplines": null,
     "template": null,
     "last_updated": "2026-09-01T09:32:06Z",
+    "thumbnail": null
+  },
+  {
+    "name": "fretwork",
+    "version": "0.4.1",
+    "authors": [
+      "Mattias Eriksson <snaggen@tuta.com>"
+    ],
+    "license": "EUPL-1.2",
+    "description": "Publication-quality guitar tablature: rhythm stems, technique symbols and ASCII tab import.",
+    "homepage": null,
+    "repository": "https://github.com/snaggen/fretwork",
+    "keywords": [
+      "guitar",
+      "tablature",
+      "tab",
+      "music",
+      "notation"
+    ],
+    "categories": [
+      "visualization"
+    ],
+    "disciplines": null,
+    "template": null,
+    "last_updated": "2026-12-17T22:03:50Z",
     "thumbnail": null
   },
   {
@@ -47758,6 +48199,34 @@
     "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/golixp-resume-zh-cn/0.1.2/thumbnail.png"
   },
   {
+    "name": "golixp-resume-zh-cn",
+    "version": "0.2.0",
+    "authors": [
+      "lixp"
+    ],
+    "license": "MIT",
+    "description": "简体中文简历模板，提供时间轴、侧边栏等七种主题。",
+    "homepage": null,
+    "repository": "https://github.com/golixp/typst-resume-zh-cn",
+    "keywords": [
+      "resume",
+      "chinese",
+      "cv",
+      "template",
+      "zh-cn"
+    ],
+    "categories": [
+      "cv"
+    ],
+    "disciplines": null,
+    "template": {
+      "path": "template",
+      "entrypoint": "main.typ"
+    },
+    "last_updated": "2026-12-14T15:59:42Z",
+    "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/golixp-resume-zh-cn/0.2.0/thumbnail.png"
+  },
+  {
     "name": "govern",
     "version": "0.1.0",
     "authors": [
@@ -48669,6 +49138,30 @@
     "disciplines": null,
     "template": null,
     "last_updated": "2026-12-09T10:35:16Z",
+    "thumbnail": null
+  },
+  {
+    "name": "gribouille",
+    "version": "0.11.0",
+    "authors": [
+      "Mickaël Canouil <https://mickael.canouil.fr>"
+    ],
+    "license": "MIT",
+    "description": "Create elegant graphics with the Grammar of Graphics.",
+    "homepage": "https://m.canouil.dev/gribouille",
+    "repository": "https://github.com/mcanouil/gribouille",
+    "keywords": [
+      "plot",
+      "chart",
+      "grammar-of-graphics",
+      "visualization"
+    ],
+    "categories": [
+      "visualization"
+    ],
+    "disciplines": null,
+    "template": null,
+    "last_updated": "2026-12-15T15:17:26Z",
     "thumbnail": null
   },
   {
@@ -50786,6 +51279,46 @@
   },
   {
     "name": "haw-hamburg",
+    "version": "0.12.0",
+    "authors": [
+      "Lasse Rosenow"
+    ],
+    "license": "GPL-3.0-only",
+    "description": "Unofficial template for writing a report or thesis in the HAW Hamburg Faculty of Computer Science and Digital Society style.",
+    "homepage": null,
+    "repository": "https://github.com/LasseRosenow/HAW-Hamburg-Typst-Template",
+    "keywords": null,
+    "categories": [
+      "report",
+      "thesis"
+    ],
+    "disciplines": null,
+    "template": null,
+    "last_updated": "2026-12-14T09:56:55Z",
+    "thumbnail": null
+  },
+  {
+    "name": "haw-hamburg",
+    "version": "0.13.0",
+    "authors": [
+      "Lasse Rosenow"
+    ],
+    "license": "GPL-3.0-only",
+    "description": "Unofficial template for writing a report or thesis in the HAW Hamburg Faculty of Computer Science and Digital Society style.",
+    "homepage": null,
+    "repository": "https://github.com/LasseRosenow/HAW-Hamburg-Typst-Template",
+    "keywords": null,
+    "categories": [
+      "report",
+      "thesis"
+    ],
+    "disciplines": null,
+    "template": null,
+    "last_updated": "2026-12-14T10:02:13Z",
+    "thumbnail": null
+  },
+  {
+    "name": "haw-hamburg",
     "version": "0.2.0",
     "authors": [
       "Lasse Rosenow"
@@ -51108,6 +51641,50 @@
     },
     "last_updated": "2026-09-10T08:41:01Z",
     "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/haw-hamburg-bachelor-thesis/0.10.0/thumbnail.png"
+  },
+  {
+    "name": "haw-hamburg-bachelor-thesis",
+    "version": "0.12.0",
+    "authors": [
+      "Lasse Rosenow"
+    ],
+    "license": "GPL-3.0-only",
+    "description": "Unofficial template for writing a bachelor-thesis in the HAW Hamburg Faculty of Computer Science and Digital Society style.",
+    "homepage": null,
+    "repository": "https://github.com/LasseRosenow/HAW-Hamburg-Typst-Template",
+    "keywords": null,
+    "categories": [
+      "thesis"
+    ],
+    "disciplines": null,
+    "template": {
+      "path": "src",
+      "entrypoint": "main.typ"
+    },
+    "last_updated": "2026-12-14T09:56:55Z",
+    "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/haw-hamburg-bachelor-thesis/0.12.0/thumbnail.png"
+  },
+  {
+    "name": "haw-hamburg-bachelor-thesis",
+    "version": "0.13.0",
+    "authors": [
+      "Lasse Rosenow"
+    ],
+    "license": "GPL-3.0-only",
+    "description": "Unofficial template for writing a bachelor-thesis in the HAW Hamburg Faculty of Computer Science and Digital Society style.",
+    "homepage": null,
+    "repository": "https://github.com/LasseRosenow/HAW-Hamburg-Typst-Template",
+    "keywords": null,
+    "categories": [
+      "thesis"
+    ],
+    "disciplines": null,
+    "template": {
+      "path": "src",
+      "entrypoint": "main.typ"
+    },
+    "last_updated": "2026-12-14T10:02:13Z",
+    "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/haw-hamburg-bachelor-thesis/0.13.0/thumbnail.png"
   },
   {
     "name": "haw-hamburg-bachelor-thesis",
@@ -51441,6 +52018,50 @@
   },
   {
     "name": "haw-hamburg-expose",
+    "version": "0.12.0",
+    "authors": [
+      "Lasse Rosenow"
+    ],
+    "license": "GPL-3.0-only",
+    "description": "Unofficial template for writing an exposé (thesis proposal) in the HAW Hamburg Faculty of Computer Science and Digital Society style.",
+    "homepage": null,
+    "repository": "https://github.com/LasseRosenow/HAW-Hamburg-Typst-Template",
+    "keywords": null,
+    "categories": [
+      "report"
+    ],
+    "disciplines": null,
+    "template": {
+      "path": "src",
+      "entrypoint": "main.typ"
+    },
+    "last_updated": "2026-12-14T09:56:55Z",
+    "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/haw-hamburg-expose/0.12.0/thumbnail.png"
+  },
+  {
+    "name": "haw-hamburg-expose",
+    "version": "0.13.0",
+    "authors": [
+      "Lasse Rosenow"
+    ],
+    "license": "GPL-3.0-only",
+    "description": "Unofficial template for writing an exposé (thesis proposal) in the HAW Hamburg Faculty of Computer Science and Digital Society style.",
+    "homepage": null,
+    "repository": "https://github.com/LasseRosenow/HAW-Hamburg-Typst-Template",
+    "keywords": null,
+    "categories": [
+      "report"
+    ],
+    "disciplines": null,
+    "template": {
+      "path": "src",
+      "entrypoint": "main.typ"
+    },
+    "last_updated": "2026-12-14T10:02:13Z",
+    "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/haw-hamburg-expose/0.13.0/thumbnail.png"
+  },
+  {
+    "name": "haw-hamburg-expose",
     "version": "0.9.0",
     "authors": [
       "Lasse Rosenow"
@@ -51482,6 +52103,50 @@
     },
     "last_updated": "2026-09-10T08:41:01Z",
     "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/haw-hamburg-master-thesis/0.10.0/thumbnail.png"
+  },
+  {
+    "name": "haw-hamburg-master-thesis",
+    "version": "0.12.0",
+    "authors": [
+      "Lasse Rosenow"
+    ],
+    "license": "GPL-3.0-only",
+    "description": "Unofficial template for writing a master-thesis in the HAW Hamburg Faculty of Computer Science and Digital Society style.",
+    "homepage": null,
+    "repository": "https://github.com/LasseRosenow/HAW-Hamburg-Typst-Template",
+    "keywords": null,
+    "categories": [
+      "thesis"
+    ],
+    "disciplines": null,
+    "template": {
+      "path": "src",
+      "entrypoint": "main.typ"
+    },
+    "last_updated": "2026-12-14T09:56:55Z",
+    "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/haw-hamburg-master-thesis/0.12.0/thumbnail.png"
+  },
+  {
+    "name": "haw-hamburg-master-thesis",
+    "version": "0.13.0",
+    "authors": [
+      "Lasse Rosenow"
+    ],
+    "license": "GPL-3.0-only",
+    "description": "Unofficial template for writing a master-thesis in the HAW Hamburg Faculty of Computer Science and Digital Society style.",
+    "homepage": null,
+    "repository": "https://github.com/LasseRosenow/HAW-Hamburg-Typst-Template",
+    "keywords": null,
+    "categories": [
+      "thesis"
+    ],
+    "disciplines": null,
+    "template": {
+      "path": "src",
+      "entrypoint": "main.typ"
+    },
+    "last_updated": "2026-12-14T10:02:13Z",
+    "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/haw-hamburg-master-thesis/0.13.0/thumbnail.png"
   },
   {
     "name": "haw-hamburg-master-thesis",
@@ -51812,6 +52477,50 @@
     },
     "last_updated": "2026-09-10T08:41:01Z",
     "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/haw-hamburg-report/0.10.0/thumbnail.png"
+  },
+  {
+    "name": "haw-hamburg-report",
+    "version": "0.12.0",
+    "authors": [
+      "Lasse Rosenow"
+    ],
+    "license": "GPL-3.0-only",
+    "description": "Unofficial template for writing a report in the HAW Hamburg Faculty of Computer Science and Digital Society style.",
+    "homepage": null,
+    "repository": "https://github.com/LasseRosenow/HAW-Hamburg-Typst-Template",
+    "keywords": null,
+    "categories": [
+      "report"
+    ],
+    "disciplines": null,
+    "template": {
+      "path": "src",
+      "entrypoint": "main.typ"
+    },
+    "last_updated": "2026-12-14T09:56:55Z",
+    "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/haw-hamburg-report/0.12.0/thumbnail.png"
+  },
+  {
+    "name": "haw-hamburg-report",
+    "version": "0.13.0",
+    "authors": [
+      "Lasse Rosenow"
+    ],
+    "license": "GPL-3.0-only",
+    "description": "Unofficial template for writing a report in the HAW Hamburg Faculty of Computer Science and Digital Society style.",
+    "homepage": null,
+    "repository": "https://github.com/LasseRosenow/HAW-Hamburg-Typst-Template",
+    "keywords": null,
+    "categories": [
+      "report"
+    ],
+    "disciplines": null,
+    "template": {
+      "path": "src",
+      "entrypoint": "main.typ"
+    },
+    "last_updated": "2026-12-14T10:02:13Z",
+    "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/haw-hamburg-report/0.13.0/thumbnail.png"
   },
   {
     "name": "haw-hamburg-report",
@@ -60394,6 +61103,70 @@
     "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/jaunty-jais/0.1.0/thumbnail.png"
   },
   {
+    "name": "jaunty-jais",
+    "version": "0.2.0",
+    "authors": [
+      "Ryan Schuetzler <@rschuetzler>"
+    ],
+    "license": "MIT AND MIT-0",
+    "description": "Manuscript submissions to the Journal of the Association for Information Systems.",
+    "homepage": null,
+    "repository": "https://github.com/rschuetzler/typst-is-templates",
+    "keywords": [
+      "JAIS",
+      "Journal of the Association for Information Systems",
+      "AIS",
+      "academic",
+      "management information systems",
+      "IS research"
+    ],
+    "categories": [
+      "paper"
+    ],
+    "disciplines": [
+      "computer-science",
+      "business"
+    ],
+    "template": {
+      "path": "template",
+      "entrypoint": "main.typ"
+    },
+    "last_updated": "2026-12-17T22:05:36Z",
+    "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/jaunty-jais/0.2.0/thumbnail.png"
+  },
+  {
+    "name": "jaunty-jais",
+    "version": "0.2.3",
+    "authors": [
+      "Ryan Schuetzler <@rschuetzler>"
+    ],
+    "license": "MIT AND MIT-0",
+    "description": "Manuscript submissions to the Journal of the Association for Information Systems.",
+    "homepage": null,
+    "repository": "https://github.com/rschuetzler/typst-is-templates",
+    "keywords": [
+      "JAIS",
+      "Journal of the Association for Information Systems",
+      "AIS",
+      "academic",
+      "management information systems",
+      "IS research"
+    ],
+    "categories": [
+      "paper"
+    ],
+    "disciplines": [
+      "computer-science",
+      "business"
+    ],
+    "template": {
+      "path": "template",
+      "entrypoint": "main.typ"
+    },
+    "last_updated": "2026-12-18T09:08:14Z",
+    "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/jaunty-jais/0.2.3/thumbnail.png"
+  },
+  {
     "name": "jiangcai-jufe-master-thesis",
     "version": "0.1.0",
     "authors": [
@@ -60733,6 +61506,37 @@
     },
     "last_updated": "2025-10-16T17:15:36Z",
     "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/jotter-polylux/0.1.0/thumbnail.png"
+  },
+  {
+    "name": "jovial-jmis",
+    "version": "0.1.0",
+    "authors": [
+      "Ryan Schuetzler <@rschuetzler>"
+    ],
+    "license": "MIT AND MIT-0",
+    "description": "Manuscript submissions to the Journal of Management Information Systems.",
+    "homepage": null,
+    "repository": "https://github.com/rschuetzler/typst-is-templates",
+    "keywords": [
+      "JMIS",
+      "Journal of Management Information Systems",
+      "academic",
+      "management information systems",
+      "IS research"
+    ],
+    "categories": [
+      "paper"
+    ],
+    "disciplines": [
+      "computer-science",
+      "business"
+    ],
+    "template": {
+      "path": "template",
+      "entrypoint": "main.typ"
+    },
+    "last_updated": "2026-12-14T09:43:10Z",
+    "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/jovial-jmis/0.1.0/thumbnail.png"
   },
   {
     "name": "js",
@@ -63740,6 +64544,62 @@
     "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/lambda-notes/0.1.1/thumbnail.png"
   },
   {
+    "name": "lambda-notes",
+    "version": "0.1.2",
+    "authors": [
+      "Michael Cecchini"
+    ],
+    "license": "MIT",
+    "description": "Clean template for university computer science notes.",
+    "homepage": null,
+    "repository": "https://github.com/cecco25/lambda-notes",
+    "keywords": [
+      "notes",
+      "university",
+      "computer-science",
+      "lecture"
+    ],
+    "categories": [
+      "book",
+      "report"
+    ],
+    "disciplines": null,
+    "template": {
+      "path": "template",
+      "entrypoint": "main.typ"
+    },
+    "last_updated": "2026-12-14T10:26:13Z",
+    "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/lambda-notes/0.1.2/thumbnail.png"
+  },
+  {
+    "name": "lambda-notes",
+    "version": "0.1.3",
+    "authors": [
+      "Michael Cecchini"
+    ],
+    "license": "MIT",
+    "description": "Clean template for university computer science notes.",
+    "homepage": null,
+    "repository": "https://github.com/cecco25/lambda-notes",
+    "keywords": [
+      "notes",
+      "university",
+      "computer-science",
+      "lecture"
+    ],
+    "categories": [
+      "book",
+      "report"
+    ],
+    "disciplines": null,
+    "template": {
+      "path": "template",
+      "entrypoint": "main.typ"
+    },
+    "last_updated": "2026-12-17T09:03:33Z",
+    "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/lambda-notes/0.1.3/thumbnail.png"
+  },
+  {
     "name": "lambdabe",
     "version": "0.1.0",
     "authors": [
@@ -64403,6 +65263,35 @@
     },
     "last_updated": "2026-10-22T16:19:59Z",
     "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/latexy-book/0.0.4/thumbnail.png"
+  },
+  {
+    "name": "laurea-report-unofficial",
+    "version": "0.1.0",
+    "authors": [
+      "Mikko Tuomikoski"
+    ],
+    "license": "MIT AND MIT-0",
+    "description": "Reports and long assignments at Laurea University of Applied Sciences (SFS 2487).",
+    "homepage": null,
+    "repository": "https://github.com/Snoozyman/laurea-templates",
+    "keywords": [
+      "report",
+      "laurea",
+      "Laurea University of Applied Sciences",
+      "university",
+      "SFS 2487",
+      "finland"
+    ],
+    "categories": [
+      "report"
+    ],
+    "disciplines": null,
+    "template": {
+      "path": "template",
+      "entrypoint": "main.typ"
+    },
+    "last_updated": "2026-12-14T09:49:03Z",
+    "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/laurea-report-unofficial/0.1.0/thumbnail.png"
   },
   {
     "name": "laurea-thesis-unofficial",
@@ -65426,6 +66315,40 @@
     },
     "last_updated": "2026-09-10T08:43:34Z",
     "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/letterloom/3.0.2/thumbnail.png"
+  },
+  {
+    "name": "letterloom",
+    "version": "3.1.0",
+    "authors": [
+      "nandac"
+    ],
+    "license": "Unlicense",
+    "description": "A highly customizable template for polished and professional letters.",
+    "homepage": null,
+    "repository": "https://github.com/nandac/letterloom",
+    "keywords": [
+      "letter",
+      "letter template",
+      "letter template typst",
+      "business correspondence",
+      "personal letter",
+      "letterhead",
+      "signature",
+      "enclosures"
+    ],
+    "categories": [
+      "office"
+    ],
+    "disciplines": [
+      "business",
+      "communication"
+    ],
+    "template": {
+      "path": "template",
+      "entrypoint": "main.typ"
+    },
+    "last_updated": "2026-12-15T14:58:58Z",
+    "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/letterloom/3.1.0/thumbnail.png"
   },
   {
     "name": "libra",
@@ -69724,6 +70647,34 @@
     "thumbnail": null
   },
   {
+    "name": "maxipst",
+    "version": "0.1.0",
+    "authors": [
+      "MaxforCherubim"
+    ],
+    "license": "MIT",
+    "description": "A clean template for Chinese-language reports: A4, automatic TOC, three-line tables, Chinese figure/table captions, circled footnotes, and syntax-highlighted code. Based on haxipst.",
+    "homepage": null,
+    "repository": "https://github.com/MaxforCherubim/maxipst",
+    "keywords": [
+      "template",
+      "report",
+      "chinese",
+      "cjk",
+      "zh"
+    ],
+    "categories": [
+      "report"
+    ],
+    "disciplines": null,
+    "template": {
+      "path": "template",
+      "entrypoint": "main.typ"
+    },
+    "last_updated": "2026-12-14T12:23:51Z",
+    "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/maxipst/0.1.0/thumbnail.png"
+  },
+  {
     "name": "may",
     "version": "0.0.1",
     "authors": [
@@ -72879,6 +73830,31 @@
     "disciplines": null,
     "template": null,
     "last_updated": "2023-12-14T10:49:34Z",
+    "thumbnail": null
+  },
+  {
+    "name": "minilamb",
+    "version": "0.2.2",
+    "authors": [
+      "Nan Huang <teddyhuangnan@gmail.com>"
+    ],
+    "license": "MIT OR Apache-2.0",
+    "description": "Minimal normal-order lambda calculus interpreter powered by WASM",
+    "homepage": null,
+    "repository": "https://github.com/TeddyHuang-00/minilamb",
+    "keywords": [
+      "lambda-calculus",
+      "functional",
+      "interpreter",
+      "reduction"
+    ],
+    "categories": [
+      "scripting",
+      "components"
+    ],
+    "disciplines": null,
+    "template": null,
+    "last_updated": "2026-12-17T08:46:30Z",
     "thumbnail": null
   },
   {
@@ -78857,6 +79833,35 @@
     "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/modern-uit-thesis/0.1.6/thumbnail.png"
   },
   {
+    "name": "modern-uit-thesis",
+    "version": "0.1.7",
+    "authors": [
+      "Moritz Jörg <@mrtz-j>",
+      "Ole Tytlandsvik <@otytlandsvik>"
+    ],
+    "license": "MIT",
+    "description": "A modern thesis template for UiT The Arctic University of Norway.",
+    "homepage": null,
+    "repository": "https://github.com/mrtz-j/typst-thesis-template",
+    "keywords": [
+      "thesis",
+      "master",
+      "uit",
+      "bachelor",
+      "university"
+    ],
+    "categories": [
+      "thesis"
+    ],
+    "disciplines": null,
+    "template": {
+      "path": "template",
+      "entrypoint": "thesis.typ"
+    },
+    "last_updated": "2026-12-15T15:14:55Z",
+    "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/modern-uit-thesis/0.1.7/thumbnail.png"
+  },
+  {
     "name": "modern-um-thesis",
     "version": "0.1.0",
     "authors": [
@@ -82088,6 +83093,34 @@
     },
     "last_updated": "2026-04-27T19:16:33Z",
     "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/muddy-mit-thesis/0.2.0/thumbnail.png"
+  },
+  {
+    "name": "mules",
+    "version": "0.1.0",
+    "authors": [
+      "Meesum Qazalbash"
+    ],
+    "license": "MIT-0",
+    "description": "Quiet, journal-style slides with a speaker's script.",
+    "homepage": null,
+    "repository": "https://github.com/Qazalbash/mules",
+    "keywords": [
+      "presentation",
+      "slides",
+      "theme",
+      "talk",
+      "speaker notes"
+    ],
+    "categories": [
+      "presentation"
+    ],
+    "disciplines": null,
+    "template": {
+      "path": "template",
+      "entrypoint": "main.typ"
+    },
+    "last_updated": "2026-12-15T16:14:36Z",
+    "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/mules/0.1.0/thumbnail.png"
   },
   {
     "name": "muw-community-templates",
@@ -90610,6 +91643,62 @@
     "thumbnail": null
   },
   {
+    "name": "permagit",
+    "version": "2.0.0",
+    "authors": [
+      "skeletony007"
+    ],
+    "license": "MIT",
+    "description": "Use Git version control.",
+    "homepage": null,
+    "repository": "https://codeberg.org/skeletony007/typst-permagit",
+    "keywords": [
+      "git",
+      "version control",
+      "integration",
+      "repository"
+    ],
+    "categories": [
+      "scripting",
+      "integration",
+      "utility"
+    ],
+    "disciplines": [
+      "computer-science"
+    ],
+    "template": null,
+    "last_updated": "2026-12-14T12:37:35Z",
+    "thumbnail": null
+  },
+  {
+    "name": "permagit",
+    "version": "2.0.1",
+    "authors": [
+      "skeletony007"
+    ],
+    "license": "MIT",
+    "description": "Use Git version control.",
+    "homepage": null,
+    "repository": "https://codeberg.org/skeletony007/typst-permagit",
+    "keywords": [
+      "git",
+      "version control",
+      "integration",
+      "repository"
+    ],
+    "categories": [
+      "scripting",
+      "integration",
+      "utility"
+    ],
+    "disciplines": [
+      "computer-science"
+    ],
+    "template": null,
+    "last_updated": "2026-12-15T16:39:25Z",
+    "thumbnail": null
+  },
+  {
     "name": "pesha",
     "version": "0.1.0",
     "authors": [
@@ -92056,6 +93145,39 @@
     "thumbnail": null
   },
   {
+    "name": "phonokit",
+    "version": "0.8.4",
+    "authors": [
+      "Guilherme D. Garcia <guilherme.garcia@lli.ulaval.ca>"
+    ],
+    "license": "MIT",
+    "description": "A toolkit to create phonological representations",
+    "homepage": "https://gdgarcia.ca/phonokit",
+    "repository": "https://github.com/guilhermegarcia/phonokit",
+    "keywords": [
+      "linguistics",
+      "phonology",
+      "phonetics",
+      "IPA",
+      "transcription",
+      "prosody",
+      "optimality-theory",
+      "features",
+      "autosegmental"
+    ],
+    "categories": [
+      "utility",
+      "text",
+      "visualization"
+    ],
+    "disciplines": [
+      "linguistics"
+    ],
+    "template": null,
+    "last_updated": "2026-12-14T13:09:40Z",
+    "thumbnail": null
+  },
+  {
     "name": "physica",
     "version": "0.7.5",
     "authors": [
@@ -93227,6 +94349,31 @@
     "thumbnail": null
   },
   {
+    "name": "pillole",
+    "version": "0.2.2",
+    "authors": [
+      "Adriano Fantini <@adrfantini>"
+    ],
+    "license": "MIT",
+    "description": "Multi-line bi-colored GitLab-style scoped labels (pills).",
+    "homepage": null,
+    "repository": "https://github.com/adrfantini/typst-scoped-pills",
+    "keywords": [
+      "label",
+      "badge",
+      "pill",
+      "gitlab",
+      "scoped-label"
+    ],
+    "categories": [
+      "components"
+    ],
+    "disciplines": null,
+    "template": null,
+    "last_updated": "2026-12-15T15:16:44Z",
+    "thumbnail": null
+  },
+  {
     "name": "pinit",
     "version": "0.1.0",
     "authors": [
@@ -93958,6 +95105,37 @@
     "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/placard/0.1.0/docs/template/thumbnail.png"
   },
   {
+    "name": "platen",
+    "version": "0.1.0",
+    "authors": [
+      "Zygmunt Krynicki <@zyga>"
+    ],
+    "license": "Apache-2.0",
+    "description": "Emulate a terminal and draw what its screen shows.",
+    "homepage": null,
+    "repository": "https://gitlab.com/zygoon/typst-platen",
+    "keywords": [
+      "terminal",
+      "ansi",
+      "escape sequences",
+      "vt100",
+      "xterm",
+      "ecma-48",
+      "console",
+      "screen",
+      "keyboard",
+      "mouse"
+    ],
+    "categories": [
+      "visualization",
+      "components"
+    ],
+    "disciplines": null,
+    "template": null,
+    "last_updated": "2026-12-17T15:23:56Z",
+    "thumbnail": null
+  },
+  {
     "name": "playwright",
     "version": "0.1.0",
     "authors": [
@@ -94021,6 +95199,39 @@
     "template": null,
     "last_updated": "2025-05-19T08:44:16Z",
     "thumbnail": null
+  },
+  {
+    "name": "pliego-tfg",
+    "version": "0.1.0",
+    "authors": [
+      "AI Checker Humanizer <https://aicheckerhumanizer.com/es>"
+    ],
+    "license": "MIT-0 AND CC-BY-SA-3.0",
+    "description": "Bachelor's and master's theses (TFG/TFM) in Spanish, for any university.",
+    "homepage": null,
+    "repository": "https://github.com/supertj/aicheckerhumanizer-mcp",
+    "keywords": [
+      "tfg",
+      "tfm",
+      "trabajo fin de grado",
+      "trabajo fin de máster",
+      "tesis",
+      "memoria",
+      "spanish",
+      "español",
+      "apa"
+    ],
+    "categories": [
+      "thesis",
+      "report"
+    ],
+    "disciplines": [],
+    "template": {
+      "path": "template",
+      "entrypoint": "main.typ"
+    },
+    "last_updated": "2026-12-17T08:30:38Z",
+    "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/pliego-tfg/0.1.0/thumbnail.png"
   },
   {
     "name": "plotst",
@@ -94137,6 +95348,29 @@
     "thumbnail": null
   },
   {
+    "name": "plumbing",
+    "version": "0.1.0",
+    "authors": [
+      "112345brian <@112345brian>"
+    ],
+    "license": "MIT",
+    "description": "Pipe values into functions, as in R.",
+    "homepage": null,
+    "repository": "https://github.com/112345brian/typst-plumbing",
+    "keywords": [
+      "pipe",
+      "operator",
+      "composition"
+    ],
+    "categories": [
+      "scripting"
+    ],
+    "disciplines": null,
+    "template": null,
+    "last_updated": "2026-12-17T17:38:52Z",
+    "thumbnail": null
+  },
+  {
     "name": "pmetrika",
     "version": "0.1.0",
     "authors": [
@@ -94167,6 +95401,35 @@
     },
     "last_updated": "2026-01-28T13:49:06Z",
     "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/pmetrika/0.1.0/thumbnail.png"
+  },
+  {
+    "name": "pocket8zines",
+    "version": "0.1.0",
+    "authors": [
+      "IsawU"
+    ],
+    "license": "MIT",
+    "description": "Create tiny 8‑page zines from a single sheet of paper.",
+    "homepage": null,
+    "repository": "https://github.com/IsawU/pocket8zines",
+    "keywords": [
+      "booklet",
+      "fold",
+      "pocketmod",
+      "zine"
+    ],
+    "categories": [
+      "layout",
+      "flyer",
+      "fun"
+    ],
+    "disciplines": null,
+    "template": {
+      "path": "template",
+      "entrypoint": "main.typ"
+    },
+    "last_updated": "2026-12-14T13:06:23Z",
+    "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/pocket8zines/0.1.0/thumbnail.png"
   },
   {
     "name": "pointless-size",
@@ -95357,6 +96620,31 @@
     "thumbnail": null
   },
   {
+    "name": "presio",
+    "version": "0.4.0",
+    "authors": [
+      "Benedict Armstrong <benedict.armstrong@inf.ethz.ch>"
+    ],
+    "license": "MIT",
+    "description": "Attach speaker notes, embedded media and HTML animations to PDF slides for presio.xyz",
+    "homepage": null,
+    "repository": "https://github.com/benedict-armstrong/presio-typst-package",
+    "keywords": [
+      "presentation",
+      "slides",
+      "speaker-notes",
+      "video",
+      "pdf"
+    ],
+    "categories": [
+      "visualization"
+    ],
+    "disciplines": null,
+    "template": null,
+    "last_updated": "2026-12-15T15:50:27Z",
+    "thumbnail": null
+  },
+  {
     "name": "pretty-cuni-thesis",
     "version": "0.1.0",
     "authors": [
@@ -95889,6 +97177,37 @@
     "thumbnail": null
   },
   {
+    "name": "prismath",
+    "version": "0.2.1",
+    "authors": [
+      "3w36zj6"
+    ],
+    "license": "MIT",
+    "description": "A mathematical brackets colorizer.",
+    "homepage": null,
+    "repository": "https://github.com/3w36zj6/typst-prismath",
+    "keywords": [
+      "math",
+      "mathematical",
+      "mathematics",
+      "equation",
+      "brackets",
+      "bracket",
+      "color",
+      "colorizer",
+      "colorize",
+      "colorization",
+      "highlight",
+      "highlighter",
+      "highlighting"
+    ],
+    "categories": [],
+    "disciplines": null,
+    "template": null,
+    "last_updated": "2026-12-15T15:53:32Z",
+    "thumbnail": null
+  },
+  {
     "name": "pro-academic-cv",
     "version": "0.1.0",
     "authors": [
@@ -95913,6 +97232,32 @@
     },
     "last_updated": "2026-02-16T10:25:42Z",
     "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/pro-academic-cv/0.1.0/thumbnail.png"
+  },
+  {
+    "name": "pro-academic-cv",
+    "version": "0.1.1",
+    "authors": [
+      "Wenhao Liao <https://whliao.me>"
+    ],
+    "license": "MIT",
+    "description": "A professional template for academic CV",
+    "homepage": null,
+    "repository": "https://github.com/whliao5am/pro-academic-cv-typst-template",
+    "keywords": [
+      "cv",
+      "academic",
+      "resume"
+    ],
+    "categories": [
+      "cv"
+    ],
+    "disciplines": null,
+    "template": {
+      "path": "template",
+      "entrypoint": "main.typ"
+    },
+    "last_updated": "2026-12-17T08:28:55Z",
+    "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/pro-academic-cv/0.1.1/thumbnail.png"
   },
   {
     "name": "pro-letter",
@@ -96988,6 +98333,29 @@
     "disciplines": null,
     "template": null,
     "last_updated": "2026-12-11T10:42:52Z",
+    "thumbnail": null
+  },
+  {
+    "name": "pure-slides",
+    "version": "0.1.1",
+    "authors": [
+      "Martin Rouxel <@happizy>"
+    ],
+    "license": "MIT-0",
+    "description": "Create slides with speaker notes and dark mode.",
+    "homepage": null,
+    "repository": "https://github.com/happizy/typst-slides-theme-pure",
+    "keywords": [
+      "slides",
+      "speaker notes",
+      "solarized"
+    ],
+    "categories": [
+      "presentation"
+    ],
+    "disciplines": null,
+    "template": null,
+    "last_updated": "2026-12-14T12:27:06Z",
     "thumbnail": null
   },
   {
@@ -102969,6 +104337,40 @@
     "thumbnail": null
   },
   {
+    "name": "sang-math",
+    "version": "1.1.3",
+    "authors": [
+      "Sang Nguyen <sangnhc87@gmail.com>"
+    ],
+    "license": "MIT",
+    "description": "Typeset Vietnamese high-school STEM exams, study books, variation tables, CeTZ geometry, and OMR sheets.",
+    "homepage": "https://hdsd-conictypst.pages.dev",
+    "repository": "https://github.com/sangnhc87/conictypst",
+    "keywords": [
+      "math",
+      "exam",
+      "vietnam",
+      "thpt",
+      "bbt",
+      "physics",
+      "chemistry"
+    ],
+    "categories": [
+      "components",
+      "layout",
+      "visualization"
+    ],
+    "disciplines": [
+      "mathematics",
+      "physics",
+      "chemistry",
+      "education"
+    ],
+    "template": null,
+    "last_updated": "2026-12-17T08:33:13Z",
+    "thumbnail": null
+  },
+  {
     "name": "sanity",
     "version": "0.1.0",
     "authors": [
@@ -103225,6 +104627,38 @@
     ],
     "template": null,
     "last_updated": "2026-11-09T08:17:41Z",
+    "thumbnail": null
+  },
+  {
+    "name": "satz",
+    "version": "0.2.1",
+    "authors": [
+      "Kyle Kahraman <kylekahraman@gmail.com>"
+    ],
+    "license": "MIT",
+    "description": "A unified document class for everyday documents — letters, invoices, reports, journals, and grant proposals. Inspired by KOMA-Script.",
+    "homepage": null,
+    "repository": "https://github.com/kylekahraman/satz",
+    "keywords": [
+      "letter",
+      "invoice",
+      "report",
+      "journal",
+      "cover",
+      "koma-script",
+      "class"
+    ],
+    "categories": [
+      "components",
+      "layout",
+      "text"
+    ],
+    "disciplines": [
+      "communication",
+      "education"
+    ],
+    "template": null,
+    "last_updated": "2026-12-15T14:53:13Z",
     "thumbnail": null
   },
   {
@@ -104270,6 +105704,33 @@
   },
   {
     "name": "scholarly-tauthesis",
+    "version": "0.28.0",
+    "authors": [
+      "Santtu Söderholm <santtu.soderholm@tuni.fi>"
+    ],
+    "license": "MIT",
+    "description": "A template for writing Tampere University theses.",
+    "homepage": null,
+    "repository": "https://gitlab.com/tuni-official/thesis-templates/tau-typst-thesis-template",
+    "keywords": [
+      "Tampere University",
+      "thesis template"
+    ],
+    "categories": [
+      "thesis"
+    ],
+    "disciplines": [
+      "education"
+    ],
+    "template": {
+      "path": "template",
+      "entrypoint": "main.typ"
+    },
+    "last_updated": "2026-12-15T16:26:47Z",
+    "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/scholarly-tauthesis/0.28.0/thumbnail.png"
+  },
+  {
+    "name": "scholarly-tauthesis",
     "version": "0.4.0",
     "authors": [
       "Santtu Söderholm <santtu.soderholm@tuni.fi>"
@@ -104519,6 +105980,36 @@
     },
     "last_updated": "2026-09-10T10:11:27Z",
     "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/sci-brain-slides/0.1.0/thumbnail.png"
+  },
+  {
+    "name": "sci-brain-slides",
+    "version": "0.2.0",
+    "authors": [
+      "GiggleLiu <@GiggleLiu>",
+      "sci-brain contributors"
+    ],
+    "license": "MIT",
+    "description": "Scientific talks with coordinated themes and layouts.",
+    "homepage": null,
+    "repository": "https://github.com/GiggleLiu/sci-brain-slides",
+    "keywords": [
+      "science",
+      "slides",
+      "touying",
+      "research",
+      "sci-brain"
+    ],
+    "categories": [
+      "presentation",
+      "components"
+    ],
+    "disciplines": null,
+    "template": {
+      "path": "template",
+      "entrypoint": "main.typ"
+    },
+    "last_updated": "2026-12-15T15:59:06Z",
+    "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/sci-brain-slides/0.2.0/thumbnail.png"
   },
   {
     "name": "scienceicons",
@@ -106235,6 +107726,35 @@
     "template": null,
     "last_updated": "2025-01-09T10:37:39Z",
     "thumbnail": null
+  },
+  {
+    "name": "semi-report",
+    "version": "0.1.0",
+    "authors": [
+      "Semibyte <@1837634311>"
+    ],
+    "license": "MIT-0",
+    "description": "A clean Chinese report template for course notes and lab reports.",
+    "homepage": null,
+    "repository": "https://github.com/1837634311/SemiReport",
+    "keywords": [
+      "notes",
+      "report",
+      "documents",
+      "lecture",
+      "student",
+      "chinese"
+    ],
+    "categories": [
+      "report"
+    ],
+    "disciplines": null,
+    "template": {
+      "path": "template",
+      "entrypoint": "template.typ"
+    },
+    "last_updated": "2026-12-14T09:04:41Z",
+    "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/semi-report/0.1.0/assets/thumbnail.png"
   },
   {
     "name": "sepay",
@@ -111635,6 +113155,34 @@
     "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/slydst/0.1.5/thumbnail.png"
   },
   {
+    "name": "slydst",
+    "version": "0.2.0",
+    "authors": [
+      "Gaspard Lambrechts <https://github.com/glambrechts>"
+    ],
+    "license": "MIT",
+    "description": "Create simple slides using standard headings, with subslides",
+    "homepage": null,
+    "repository": "https://github.com/glambrechts/slydst",
+    "keywords": [
+      "slides",
+      "diapositives",
+      "presentation"
+    ],
+    "categories": [
+      "presentation",
+      "layout",
+      "components"
+    ],
+    "disciplines": null,
+    "template": {
+      "path": "template",
+      "entrypoint": "main.typ"
+    },
+    "last_updated": "2026-12-17T21:44:05Z",
+    "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/slydst/0.2.0/thumbnail.png"
+  },
+  {
     "name": "smartaref",
     "version": "0.1.0",
     "authors": [
@@ -111683,6 +113231,33 @@
     "disciplines": null,
     "template": null,
     "last_updated": "2026-11-09T16:13:29Z",
+    "thumbnail": null
+  },
+  {
+    "name": "smooth-pandoc",
+    "version": "0.1.0",
+    "authors": [
+      "bri <@112345brian>"
+    ],
+    "license": "MIT",
+    "description": "Bring Pandoc's citation features with you from Quarto.",
+    "homepage": null,
+    "repository": "https://github.com/112345brian/smooth-pandoc",
+    "keywords": [
+      "citation",
+      "pandoc",
+      "quarto",
+      "migration",
+      "csl",
+      "bibliography"
+    ],
+    "categories": [
+      "model",
+      "integration"
+    ],
+    "disciplines": null,
+    "template": null,
+    "last_updated": "2026-12-15T14:45:14Z",
     "thumbnail": null
   },
   {
@@ -113112,6 +114687,38 @@
     },
     "last_updated": "2026-07-23T12:07:29Z",
     "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/spicky/0.1.0/assets/thumbnail.png"
+  },
+  {
+    "name": "spicky",
+    "version": "0.2.2",
+    "authors": [
+      "Basil Feitknecht <https://0xbf.ch>"
+    ],
+    "license": "Unlicense",
+    "description": "A compact, customizable toolkit for clear multi-column cheatsheets.",
+    "homepage": null,
+    "repository": "https://github.com/bfeitknecht/spicky",
+    "keywords": [
+      "cheatsheet",
+      "study",
+      "notes",
+      "pseudocode",
+      "tables"
+    ],
+    "categories": [
+      "components",
+      "layout"
+    ],
+    "disciplines": [
+      "computer-science",
+      "mathematics"
+    ],
+    "template": {
+      "path": "template",
+      "entrypoint": "main.typ"
+    },
+    "last_updated": "2026-12-14T12:35:22Z",
+    "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/spicky/0.2.2/assets/thumbnail.png"
   },
   {
     "name": "splash",
@@ -117451,6 +119058,34 @@
     "thumbnail": null
   },
   {
+    "name": "synkit",
+    "version": "0.3.1",
+    "authors": [
+      "Guilherme D. Garcia <guilherme.garcia@lli.ulaval.ca>"
+    ],
+    "license": "MIT",
+    "description": "A toolkit to create syntactic representations",
+    "homepage": "https://gdgarcia.ca/synkit",
+    "repository": "https://github.com/guilhermegarcia/synkit",
+    "keywords": [
+      "linguistics",
+      "syntax",
+      "semantics",
+      "morphology"
+    ],
+    "categories": [
+      "utility",
+      "text",
+      "visualization"
+    ],
+    "disciplines": [
+      "linguistics"
+    ],
+    "template": null,
+    "last_updated": "2026-12-15T15:43:00Z",
+    "thumbnail": null
+  },
+  {
     "name": "syntree",
     "version": "0.1.0",
     "authors": [
@@ -119835,6 +121470,30 @@
     "thumbnail": null
   },
   {
+    "name": "teppitsu",
+    "version": "0.1.0",
+    "authors": [
+      "Alex Moriarty <@a-ws-m>"
+    ],
+    "license": "MIT",
+    "description": "Render Tekken notation and four-button inputs as diagrams.",
+    "homepage": null,
+    "repository": "https://github.com/a-ws-m/teppitsu",
+    "keywords": [
+      "tekken",
+      "fighting-games",
+      "notation"
+    ],
+    "categories": [
+      "components",
+      "visualization"
+    ],
+    "disciplines": null,
+    "template": null,
+    "last_updated": "2026-12-14T13:01:29Z",
+    "thumbnail": null
+  },
+  {
     "name": "tessera",
     "version": "0.1.0",
     "authors": [
@@ -121519,6 +123178,42 @@
     "thumbnail": null
   },
   {
+    "name": "theorion",
+    "version": "0.6.1",
+    "authors": [
+      "OrangeX4"
+    ],
+    "license": "MIT",
+    "description": "Out-of-the-box, customizable and multilingual theorem environment package.",
+    "homepage": null,
+    "repository": "https://github.com/OrangeX4/typst-theorion",
+    "keywords": [
+      "theorem",
+      "corollary",
+      "lemma",
+      "html",
+      "environment",
+      "math",
+      "box",
+      "multilingual",
+      "boxes",
+      "colorful"
+    ],
+    "categories": [
+      "components"
+    ],
+    "disciplines": [
+      "computer-science",
+      "engineering",
+      "mathematics",
+      "physics",
+      "education"
+    ],
+    "template": null,
+    "last_updated": "2026-12-14T09:39:34Z",
+    "thumbnail": null
+  },
+  {
     "name": "thesis-simple-uofg",
     "version": "0.1.0",
     "authors": [
@@ -122479,6 +124174,33 @@
     "template": null,
     "last_updated": "2025-04-28T07:51:16Z",
     "thumbnail": null
+  },
+  {
+    "name": "tidy-quote",
+    "version": "0.1.0",
+    "authors": [
+      "faasss <@faasss>"
+    ],
+    "license": "MIT",
+    "description": "Quote, invoice, and follow-up plan documents for freelancers.",
+    "homepage": null,
+    "repository": "https://github.com/faasss/tidy-quote",
+    "keywords": [
+      "quote",
+      "invoice",
+      "freelancer",
+      "follow-up"
+    ],
+    "categories": [
+      "office"
+    ],
+    "disciplines": null,
+    "template": {
+      "path": "template",
+      "entrypoint": "main.typ"
+    },
+    "last_updated": "2026-12-18T09:04:59Z",
+    "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/tidy-quote/0.1.0/thumbnail.png"
   },
   {
     "name": "tidymind",
@@ -123641,6 +125363,30 @@
     },
     "last_updated": "2026-11-09T15:37:53Z",
     "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/tl-modern-report/0.1.0/thumbnail.png"
+  },
+  {
+    "name": "tl-modern-report",
+    "version": "0.1.1",
+    "authors": [
+      "Iulian Rotaru <iulian@rotaru.cc>",
+      "TactileLibrary® <tactile.library@e-uvt.ro>"
+    ],
+    "license": "MIT",
+    "description": "Clean and modern document style built for the TactileLibrary® Research Center.",
+    "homepage": null,
+    "repository": null,
+    "keywords": null,
+    "categories": [
+      "report",
+      "office"
+    ],
+    "disciplines": null,
+    "template": {
+      "path": "template",
+      "entrypoint": "main.typ"
+    },
+    "last_updated": "2026-12-14T08:40:49Z",
+    "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/tl-modern-report/0.1.1/thumbnail.png"
   },
   {
     "name": "tlacuache-thesis-fc-unam",
@@ -135442,6 +137188,62 @@
     "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/uepg-tcc-unofficial/0.1.0/thumbnail.png"
   },
   {
+    "name": "uestc-thesis-pass",
+    "version": "0.1.0",
+    "authors": [
+      "Tianyu Xiong <@tianyuxbear>"
+    ],
+    "license": "MIT AND MIT-0 AND CC-BY-SA-3.0",
+    "description": "Thesis for the University of Electronic Science and Technology of China (UESTC). 电子科技大学学位论文。",
+    "homepage": null,
+    "repository": "https://github.com/tianyuxbear/uestc-thesis-pass",
+    "keywords": [
+      "UESTC",
+      "University of Electronic Science and Technology of China",
+      "电子科技大学",
+      "thesis",
+      "dissertation"
+    ],
+    "categories": [
+      "thesis"
+    ],
+    "disciplines": null,
+    "template": {
+      "path": "template",
+      "entrypoint": "thesis.typ"
+    },
+    "last_updated": "2026-12-14T10:22:58Z",
+    "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/uestc-thesis-pass/0.1.0/thumbnail.png"
+  },
+  {
+    "name": "uestc-thesis-pass",
+    "version": "0.1.1",
+    "authors": [
+      "Tianyu Xiong <@tianyuxbear>"
+    ],
+    "license": "MIT AND MIT-0 AND CC-BY-SA-3.0",
+    "description": "Thesis for the University of Electronic Science and Technology of China (UESTC). 电子科技大学学位论文。",
+    "homepage": null,
+    "repository": "https://github.com/tianyuxbear/uestc-thesis-pass",
+    "keywords": [
+      "UESTC",
+      "University of Electronic Science and Technology of China",
+      "电子科技大学",
+      "thesis",
+      "dissertation"
+    ],
+    "categories": [
+      "thesis"
+    ],
+    "disciplines": null,
+    "template": {
+      "path": "template",
+      "entrypoint": "thesis.typ"
+    },
+    "last_updated": "2026-12-15T15:04:59Z",
+    "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/uestc-thesis-pass/0.1.1/thumbnail.png"
+  },
+  {
     "name": "ufpr-unofficial",
     "version": "2022.0.0",
     "authors": [
@@ -136107,6 +137909,33 @@
     "disciplines": null,
     "template": null,
     "last_updated": "2026-09-25T09:03:01Z",
+    "thumbnail": null
+  },
+  {
+    "name": "unichar",
+    "version": "0.4.2",
+    "authors": [
+      "Malo <@MDLC01>"
+    ],
+    "license": "MIT AND Unicode-3.0",
+    "description": "A partial port of the Unicode Character Database.",
+    "homepage": null,
+    "repository": "https://github.com/MDLC01/unichar",
+    "keywords": [
+      "Unicode Character Database",
+      "UCD",
+      "Unicode",
+      "UnicodeData.txt",
+      "MathClass.txt",
+      "NamesList.txt"
+    ],
+    "categories": [
+      "scripting",
+      "integration"
+    ],
+    "disciplines": null,
+    "template": null,
+    "last_updated": "2026-12-17T21:35:33Z",
     "thumbnail": null
   },
   {
@@ -141556,6 +143385,36 @@
     "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/visillos-excelencia/0.3.1/thumbnail.png"
   },
   {
+    "name": "visillos-excelencia",
+    "version": "0.4.0",
+    "authors": [
+      "Jesús Manuel González Meneses"
+    ],
+    "license": "MIT",
+    "description": "Unofficial template for Excellence Baccalaureate projects at IES Carmen Martín Gaite (Spain) // Plantilla para los proyectos del Bachillerato de Excelencia del IES Carmen Martín Gaite.",
+    "homepage": null,
+    "repository": "https://github.com/13Stokes31/visillos-excelencia",
+    "keywords": [
+      "proyecto",
+      "investigación",
+      "bachillerato",
+      "excelencia",
+      "spanish",
+      "research"
+    ],
+    "categories": [
+      "report",
+      "thesis"
+    ],
+    "disciplines": null,
+    "template": {
+      "path": "template",
+      "entrypoint": "main.typ"
+    },
+    "last_updated": "2026-12-14T12:57:47Z",
+    "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/visillos-excelencia/0.4.0/thumbnail.png"
+  },
+  {
     "name": "visual-cetz",
     "version": "0.1.0",
     "authors": [
@@ -144896,6 +146755,29 @@
     "thumbnail": null
   },
   {
+    "name": "zeitline",
+    "version": "0.2.0",
+    "authors": [
+      "teismar"
+    ],
+    "license": "MIT",
+    "description": "Plot timelines",
+    "homepage": null,
+    "repository": "https://github.com/teismar/typst-zeitline",
+    "keywords": [
+      "timeline",
+      "visualization"
+    ],
+    "categories": [
+      "visualization",
+      "components"
+    ],
+    "disciplines": null,
+    "template": null,
+    "last_updated": "2026-12-14T09:05:37Z",
+    "thumbnail": null
+  },
+  {
     "name": "zen-utbm-report",
     "version": "0.1.0",
     "authors": [
@@ -145838,6 +147720,33 @@
     "disciplines": [],
     "template": null,
     "last_updated": "2025-04-04T10:04:52Z",
+    "thumbnail": null
+  },
+  {
+    "name": "zoetrope",
+    "version": "0.1.0",
+    "authors": [
+      "zral0kh"
+    ],
+    "license": "MIT",
+    "description": "Videos and Audio without boilerplate!",
+    "homepage": null,
+    "repository": "https://github.com/zral0kh/zoetrope",
+    "keywords": [
+      "video",
+      "gif",
+      "media",
+      "audio",
+      "html"
+    ],
+    "categories": [
+      "components",
+      "integration",
+      "utility"
+    ],
+    "disciplines": null,
+    "template": null,
+    "last_updated": "2026-12-17T15:20:50Z",
     "thumbnail": null
   }
 ]
