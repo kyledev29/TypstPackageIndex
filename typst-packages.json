@@ -4027,6 +4027,35 @@
     "thumbnail": null
   },
   {
+    "name": "amatl",
+    "version": "0.1.0",
+    "authors": [
+      "Alejandro Bernal Estrada <https://github.com/Richard7987>"
+    ],
+    "license": "MIT-0",
+    "description": "Academic poster with numbered section bars, callouts and a color palette.",
+    "homepage": null,
+    "repository": "https://github.com/Richard7987/amatl",
+    "keywords": [
+      "poster",
+      "academic",
+      "conference",
+      "scientific",
+      "research",
+      "A0"
+    ],
+    "categories": [
+      "poster"
+    ],
+    "disciplines": null,
+    "template": {
+      "path": "template",
+      "entrypoint": "main.typ"
+    },
+    "last_updated": "2026-12-21T15:50:37Z",
+    "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/amatl/0.1.0/thumbnail.png"
+  },
+  {
     "name": "ambivalent-amcis",
     "version": "0.1.0",
     "authors": [
@@ -7409,6 +7438,32 @@
     "disciplines": null,
     "template": null,
     "last_updated": "2026-12-17T21:40:10Z",
+    "thumbnail": null
+  },
+  {
+    "name": "bamboo",
+    "version": "0.3.0",
+    "authors": [
+      "Alex Anderson"
+    ],
+    "license": "MIT",
+    "description": "Load, transform and summarise tabular data.",
+    "homepage": null,
+    "repository": "https://github.com/Alpha9463/bamboo",
+    "keywords": [
+      "dataframe",
+      "data",
+      "csv",
+      "statistics",
+      "table"
+    ],
+    "categories": [
+      "scripting",
+      "integration"
+    ],
+    "disciplines": null,
+    "template": null,
+    "last_updated": "2026-12-21T15:54:14Z",
     "thumbnail": null
   },
   {
@@ -13222,6 +13277,29 @@
     ],
     "template": null,
     "last_updated": "2026-11-16T13:36:05Z",
+    "thumbnail": null
+  },
+  {
+    "name": "brandloom",
+    "version": "0.0.1",
+    "authors": [
+      "Fernando Bryan Reza Campos <https://github.com/Yrrrrrf>"
+    ],
+    "license": "MIT",
+    "description": "Create branded business documents with validated data.",
+    "homepage": null,
+    "repository": "https://github.com/Yrrrrrf/brand",
+    "keywords": [
+      "branding",
+      "documents",
+      "templates"
+    ],
+    "categories": [
+      "utility"
+    ],
+    "disciplines": null,
+    "template": null,
+    "last_updated": "2026-12-21T15:31:56Z",
     "thumbnail": null
   },
   {
@@ -36122,6 +36200,34 @@
     "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/endfield-doc/0.1.2/thumbnail.png"
   },
   {
+    "name": "endfield-doc",
+    "version": "0.1.3",
+    "authors": [
+      "metasequoiaNI <@Ives-Natsume>"
+    ],
+    "license": "MIT",
+    "description": "A4 document theme styled after the Arknights: Endfield aesthetic.",
+    "homepage": null,
+    "repository": "https://github.com/Ives-Natsume/typst-endfield-doc-theme.git",
+    "keywords": [
+      "document",
+      "theme",
+      "arknights",
+      "endfield",
+      "a4"
+    ],
+    "categories": [
+      "office"
+    ],
+    "disciplines": null,
+    "template": {
+      "path": "template",
+      "entrypoint": "main.typ"
+    },
+    "last_updated": "2026-12-21T16:04:40Z",
+    "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/endfield-doc/0.1.3/thumbnail.png"
+  },
+  {
     "name": "energy-dia",
     "version": "0.1.0",
     "authors": [
@@ -41725,6 +41831,41 @@
     "template": null,
     "last_updated": "2025-07-15T07:10:09Z",
     "thumbnail": null
+  },
+  {
+    "name": "flamegold",
+    "version": "0.1.0",
+    "authors": [
+      "Zhen Huang <https://github.com/zhenhuang-tw>"
+    ],
+    "license": "MIT AND MIT-0",
+    "description": "Law papers modeled on Taiwan law journals (unofficial)",
+    "homepage": null,
+    "repository": "https://github.com/zhenhuang-tw/flamegold",
+    "keywords": [
+      "law",
+      "law-review",
+      "legal-citation",
+      "csl",
+      "chinese",
+      "traditional-chinese",
+      "zh-TW",
+      "taiwan",
+      "NTULJ",
+      "TULR"
+    ],
+    "categories": [
+      "paper"
+    ],
+    "disciplines": [
+      "law"
+    ],
+    "template": {
+      "path": "template",
+      "entrypoint": "main.typ"
+    },
+    "last_updated": "2026-12-21T10:10:09Z",
+    "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/flamegold/0.1.0/thumbnail.png"
   },
   {
     "name": "flautomat",
@@ -61167,6 +61308,38 @@
     "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/jaunty-jais/0.2.3/thumbnail.png"
   },
   {
+    "name": "jaunty-jais",
+    "version": "0.2.4",
+    "authors": [
+      "Ryan Schuetzler <@rschuetzler>"
+    ],
+    "license": "MIT AND MIT-0",
+    "description": "Manuscript submissions to the Journal of the Association for Information Systems.",
+    "homepage": null,
+    "repository": "https://github.com/rschuetzler/typst-is-templates",
+    "keywords": [
+      "JAIS",
+      "Journal of the Association for Information Systems",
+      "AIS",
+      "academic",
+      "management information systems",
+      "IS research"
+    ],
+    "categories": [
+      "paper"
+    ],
+    "disciplines": [
+      "computer-science",
+      "business"
+    ],
+    "template": {
+      "path": "template",
+      "entrypoint": "main.typ"
+    },
+    "last_updated": "2026-12-21T10:51:26Z",
+    "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/jaunty-jais/0.2.4/thumbnail.png"
+  },
+  {
     "name": "jiangcai-jufe-master-thesis",
     "version": "0.1.0",
     "authors": [
@@ -63031,6 +63204,34 @@
     "template": null,
     "last_updated": "2026-12-11T07:46:01Z",
     "thumbnail": null
+  },
+  {
+    "name": "kestrel-extarticle",
+    "version": "0.1.0",
+    "authors": [
+      "Aranya Gupta"
+    ],
+    "license": "MIT",
+    "description": "Technical reports and papers with the eight type sizes of LaTeX’s extarticle class.",
+    "homepage": null,
+    "repository": null,
+    "keywords": [
+      "extarticle",
+      "latex",
+      "article",
+      "academic"
+    ],
+    "categories": [
+      "report",
+      "paper"
+    ],
+    "disciplines": null,
+    "template": {
+      "path": "template",
+      "entrypoint": "main.typ"
+    },
+    "last_updated": "2026-12-21T16:22:42Z",
+    "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/kestrel-extarticle/0.1.0/thumbnail.png"
   },
   {
     "name": "keyle",
@@ -66704,6 +66905,35 @@
     "disciplines": null,
     "template": null,
     "last_updated": "2026-03-14T08:26:06Z",
+    "thumbnail": null
+  },
+  {
+    "name": "lilaq",
+    "version": "0.7.0",
+    "authors": [
+      "Mc-Zen <https://github.com/Mc-Zen>"
+    ],
+    "license": "MIT",
+    "description": "Scientific data visualization.",
+    "homepage": "https://lilaq.org",
+    "repository": "https://github.com/lilaq-project/lilaq",
+    "keywords": [
+      "plotting",
+      "diagram",
+      "axis",
+      "matplotlib",
+      "tikz",
+      "pgfplots",
+      "graph",
+      "visualisation",
+      "chart"
+    ],
+    "categories": [
+      "visualization"
+    ],
+    "disciplines": null,
+    "template": null,
+    "last_updated": "2026-12-21T15:38:40Z",
     "thumbnail": null
   },
   {
@@ -86589,6 +86819,24 @@
     "thumbnail": null
   },
   {
+    "name": "numerado",
+    "version": "0.1.0",
+    "authors": [
+      "Vadim Zyamalov",
+      "originally by Edhebi"
+    ],
+    "license": "MIT-0",
+    "description": "Extended numbering patterns using the CSS Counter Styles spec",
+    "homepage": null,
+    "repository": "https://github.com/vadim-zyamalov/typst-package-numerado",
+    "keywords": null,
+    "categories": null,
+    "disciplines": null,
+    "template": null,
+    "last_updated": "2026-12-21T15:44:17Z",
+    "thumbnail": null
+  },
+  {
     "name": "numeris-scribere",
     "version": "0.1.3",
     "authors": [
@@ -91592,6 +91840,28 @@
     "disciplines": null,
     "template": null,
     "last_updated": "2026-03-31T11:40:35Z",
+    "thumbnail": null
+  },
+  {
+    "name": "pergamon",
+    "version": "0.9.0",
+    "authors": [
+      "Alexander Koller <akoller@gmail.com>"
+    ],
+    "license": "MIT",
+    "description": "Customizable BibLaTeX-style citations and bibliographies.",
+    "homepage": null,
+    "repository": "https://github.com/alexanderkoller/pergamon",
+    "keywords": [
+      "bibliography",
+      "bibtex",
+      "biblatex",
+      "citations"
+    ],
+    "categories": null,
+    "disciplines": null,
+    "template": null,
+    "last_updated": "2026-12-21T15:14:42Z",
     "thumbnail": null
   },
   {
@@ -106047,6 +106317,25 @@
     "disciplines": null,
     "template": null,
     "last_updated": "2025-04-28T07:39:53Z",
+    "thumbnail": null
+  },
+  {
+    "name": "scienceicons",
+    "version": "0.2.0",
+    "authors": [
+      "rowanc1"
+    ],
+    "license": "MIT",
+    "description": "SVG icons for open-science articles",
+    "homepage": null,
+    "repository": "https://github.com/continuous-foundation/scienceicons",
+    "keywords": [
+      "icons"
+    ],
+    "categories": null,
+    "disciplines": null,
+    "template": null,
+    "last_updated": "2026-12-21T10:44:44Z",
     "thumbnail": null
   },
   {
@@ -146155,6 +146444,34 @@
     "disciplines": null,
     "template": null,
     "last_updated": "2026-02-09T13:22:09Z",
+    "thumbnail": null
+  },
+  {
+    "name": "zebra-mark",
+    "version": "0.1.0",
+    "authors": [
+      "Zebra Lab, UESTC <https://github.com/zebra-uestc>"
+    ],
+    "license": "MIT",
+    "description": "Inline and anchored notes, track changes, four output modes, and margin marks.",
+    "homepage": null,
+    "repository": "https://github.com/zebra-uestc/zebra-mark",
+    "keywords": [
+      "notes",
+      "todo",
+      "revision",
+      "track-changes",
+      "review",
+      "annotation",
+      "margin-notes"
+    ],
+    "categories": [
+      "utility",
+      "components"
+    ],
+    "disciplines": null,
+    "template": null,
+    "last_updated": "2026-12-21T16:34:16Z",
     "thumbnail": null
   },
   {
