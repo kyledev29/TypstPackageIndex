@@ -76173,6 +76173,35 @@
   },
   {
     "name": "modern-cv",
+    "version": "0.11.0",
+    "authors": [
+      "Paul Tsouchlos <https://github.com/ptsouchlos>"
+    ],
+    "license": "MIT",
+    "description": "A modern resume template based on the Awesome-CV Latex template.",
+    "homepage": null,
+    "repository": "https://github.com/ptsouchlos/modern-cv",
+    "keywords": [
+      "CV",
+      "Curriculum Vitae",
+      "Resume",
+      "Minimalistic",
+      "Professional",
+      "Modern"
+    ],
+    "categories": [
+      "cv"
+    ],
+    "disciplines": [],
+    "template": {
+      "path": "template",
+      "entrypoint": "resume.typ"
+    },
+    "last_updated": "2026-12-22T12:32:22Z",
+    "thumbnail": "https://raw.githubusercontent.com/typst/packages/main/packages/preview/modern-cv/0.11.0/assets/images/resume.png"
+  },
+  {
+    "name": "modern-cv",
     "version": "0.2.0",
     "authors": [
       "Paul Tsouchlos <https://github.com/DeveloperPaul123>"
