@@ -44,11 +44,9 @@ jobs:
 
           echo "Configuring sparse checkout..."
 
-          git -C "$REPO_DIR" sparse-checkout init --no-cone
-
-          git -C "$REPO_DIR" sparse-checkout set \
-            --no-cone \
-            'packages/preview/*/*/typst.toml'
+          # The tree index needs every tracked file under preview packages.
+          git -C "$REPO_DIR" sparse-checkout init --cone
+          git -C "$REPO_DIR" sparse-checkout set packages/preview
 
           git -C "$REPO_DIR" checkout main
 
@@ -180,6 +178,7 @@ jobs:
           # --------------------------------------------------
 
           packages = []
+          package_trees = {}
 
           fields = (
               "name",
@@ -236,7 +235,35 @@ jobs:
                   )
 
               # --------------------------------------------------
-              # 4. Get package last_updated
+              # 4. Build package filesystem tree
+              # --------------------------------------------------
+
+              package_dir = manifest_path.parent
+              tree_paths = []
+
+              for entry in package_dir.rglob("*"):
+                  entry_path = entry.relative_to(
+                      package_dir
+                  ).as_posix()
+
+                  if entry.is_dir():
+                      entry_path += "/"
+
+                  tree_paths.append(entry_path)
+
+              tree_paths.sort()
+
+              versions = package_trees.setdefault(name, {})
+
+              if version in versions:
+                  raise ValueError(
+                      f"Duplicate package version: {name}@{version}"
+                  )
+
+              versions[version] = tree_paths
+
+              # --------------------------------------------------
+              # 5. Get package last_updated
               # --------------------------------------------------
 
               updated = package_updates.get((name, version))
@@ -255,7 +282,7 @@ jobs:
               )
 
               # --------------------------------------------------
-              # 5. Get absolute thumbnail URL
+              # 6. Get absolute thumbnail URL
               # --------------------------------------------------
 
               thumbnail = data.get(
@@ -301,7 +328,7 @@ jobs:
               packages.append(result)
 
           # --------------------------------------------------
-          # 6. Sort packages
+          # 7. Sort packages
           # --------------------------------------------------
 
           packages.sort(
@@ -312,7 +339,7 @@ jobs:
           )
 
           # --------------------------------------------------
-          # 7. Export JSON
+          # 8. Export JSON
           # --------------------------------------------------
 
           output = Path("typst-packages.json")
@@ -329,20 +356,55 @@ jobs:
           print(f"Indexed {len(packages)} packages.")
           print(f"Output: {output}")
 
+          # --------------------------------------------------
+          # 9. Export package filesystem tree
+          # --------------------------------------------------
+
+          tree_index = {
+              name: {
+                  version: package_trees[name][version]
+                  for version in sorted(package_trees[name])
+              }
+              for name in sorted(package_trees)
+          }
+
+          tree_output = Path("typst-packages-tree.json")
+
+          tree_output.write_text(
+              json.dumps(
+                  tree_index,
+                  ensure_ascii=False,
+                  indent=2
+              ) + "\\n",
+              encoding="utf-8"
+          )
+
+          total_paths = sum(
+              len(paths)
+              for versions in tree_index.values()
+              for paths in versions.values()
+          )
+
+          print(
+              f"Indexed {total_paths} filesystem paths "
+              f"across {len(tree_index)} packages."
+          )
+          print(f"Output: {tree_output}")
+
           PY
 
-      - name: Commit updated package index
+      - name: Commit updated package indexes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email \
             "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add typst-packages.json
+          git add typst-packages.json typst-packages-tree.json
 
           if git diff --cached --quiet; then
             echo "No changes detected."
             exit 0
           fi
 
-          git commit -m "chore: update Typst package index"
+          git commit -m "chore: update Typst package indexes"
           git push
